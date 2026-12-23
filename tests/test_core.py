@@ -112,9 +112,27 @@ def test_model_output_that_is_not_a_table_does_not_crash():
         receipt.judge({1: bad, 2: bad})
 
 
-def test_receipt_sum_supports_a_single_read():
-    out = receipt.judge({1: {"total": "60.000", "cash": "100.000", "change": "40.000"}, 2: None})
-    assert out["total"].status == ACCEPT and out["tax"].status == ABSTAIN
+def test_receipt_needs_a_second_look_even_when_the_sum_fits():
+    first = {"total": "60.000", "cash": "100.000", "change": "40.000"}
+    out = receipt.judge({1: first, 2: None})
+    assert out["total"].status == REVIEW and out["tax"].status == ABSTAIN
+    assert receipt.judge({1: first, 2: {"total": "60.000"}}, need=3)["total"].status == ACCEPT  # two reads and the sum
+
+
+def test_one_look_that_fits_itself_is_not_enough():
+    """Seen with a real model on a bad photocopy: the enlarged look returned 84 for every row, in figures, words and sums."""
+    looks = page()
+    invented = {"rows": [{"subject": "CHEMISTRY", "theory": "54", "practical": "30", "total": "84", "total_in_words": "EIGHTY FOUR"}]}
+    out, _ = marksheet.judge({**looks, 3: invented})
+    assert out["total:CHEMISTRY"].status == REVIEW
+
+
+def test_disputed_marks_send_name_and_roll_number_to_a_person():
+    looks = page()
+    looks[2]["rows"][0]["words"] = "SEVENTY ONE"
+    out, _ = marksheet.judge(looks)
+    assert {out[f].status for f in ("total:ENGLISH", "name", "roll_no", "year")} == {REVIEW}
+    assert out["total:HINDI"].status == ACCEPT
     assert receipt.judge({1: {"total": "60.000"}, 2: {"total": "50.000"}})["total"].status == REVIEW
 
 

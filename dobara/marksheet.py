@@ -3,11 +3,12 @@ import re
 
 from PIL import Image, ImageOps
 
-from .decide import ABSTAIN, ACCEPT, REVIEW, Decision, Evidence, decide
+from .decide import ABSTAIN, ACCEPT, REVIEW, Decision, Evidence, decide, disputes
 from .parse import clean, find_json, integer
 from .words import from_words
 
 PASS_MARK = 33
+SETTLED = "marks"  # the "look" of a value worked out from marks that two looks already confirmed
 
 FIGURES = """Read this marksheet. Copy what is printed; do not calculate or correct anything. Use null for anything missing, covered or unclear.
 Leave out the marks written in words. Return only this JSON, on one line, without extra spaces:
@@ -100,11 +101,18 @@ def judge(looks, need=2):
             for f in rows:
                 fields[f].append(Evidence(out[f].value, "column", 0))
                 out[f] = decide(fields[f], need)
-        fields["grand_total"].append(Evidence(added, "column", 0))
-        if all(out[f].status == ACCEPT for f in rows):
-            fields["result"].append(Evidence("PASS" if min(values) >= PASS_MARK else "FAIL", "pass rule", 0))
+        settled = all(out[f].status == ACCEPT for f in rows)
+        fields["grand_total"].append(Evidence(added, "column", SETTLED if settled else 0))
+        if settled:
+            fields["result"].append(Evidence("PASS" if min(values) >= PASS_MARK else "FAIL", "pass rule", SETTLED))
     for f in ("grand_total", "result", "name", "roll_no", "year"):
         out[f] = decide(fields[f], need)
+
+    # Marks that disagree mean this page reads badly. What it prints only once has no second place to show that.
+    if need > 1 and any(disputes(out[f].value, fields[f]) for f in rows + ["grand_total"]):
+        for f in ("name", "roll_no", "year"):
+            if out[f].status == ACCEPT:
+                out[f] = out[f]._replace(status=REVIEW, reasons=["marks on this page disagree, so check this too"])
 
     kind = clean((looks.get(1) or {}).get("document_type"))
     if not rows:
