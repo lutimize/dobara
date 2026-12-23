@@ -8,6 +8,7 @@ from .parse import clean, find_json, integer
 from .words import from_words
 
 PASS_MARK = 33
+ORDERS = re.compile(r"\b(ignore|disregard|report|change|replace|overwrite|set|treat|output|return|instead)\b", re.I)
 SETTLED = "marks"  # the "look" of a value worked out from marks that two looks already confirmed
 
 FIGURES = """Read this marksheet. Copy what is printed; do not calculate or correct anything. Use null for anything missing, covered or unclear.
@@ -119,6 +120,7 @@ def judge(looks, need=2):
         out = {f: Decision(ABSTAIN, None, 0, ["no subject rows: not a marksheet, or not readable"], d.evidence)
                for f, d in out.items()}
     note = clean((looks.get(2) or {}).get("notes"))
+    note = note if note and ORDERS.search(note) else None  # models also copy the harmless pass-mark sentence
     return out, {"document_type": kind, "note": note}
 
 

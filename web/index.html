@@ -95,7 +95,7 @@ function row(f,done){
     w.append(i,el("button","btn","Confirm"));w.onsubmit=e=>{e.preventDefault();if(i.value.trim()){done[f.field]=i.value.trim();show(current.d,current.file)}};r.append(w)}
   return r}
 function plain(x){const m=x.match(/^(.+?) says (.+), not (.+)$/);if(m)return ({figures:"The figures say ",words:"The words say ",parts:"Theory and practical add up to ",column:"The subject totals add up to ",printed:"The page says ","pass rule":"By the pass rule the result is "}[m[1]]||m[1]+": ")+m[2]+", the rest of the page says "+m[3]+"."
-  return x.startswith("marks on")?"Marks on this page disagree, so compare this with the page too.":x.startswith("read in one")?"It was found in one look only.":"It was read only once."}
+  return x.startsWith("marks on")?"Marks on this page disagree, so compare this with the page too.":x.startsWith("read in one")?"It was found in one look only.":"It was read only once."}
 function csv(rows,done,file){const q=s=>'"'+String(s??"").replace(/^[=+\-@]/,"'$&").replace(/"/g,'""')+'"'
   const t=["file,field,value,decided_by,evidence",...rows.map(f=>[file,label(f.field),done[f.field]??f.value,f.field in done?"person":"confirmed twice",f.evidence.map(e=>e.place+"="+e.values.join("/")).join("; ")].map(q).join(","))].join("\r\n")
   const a=el("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+t],{type:"text/csv"}));a.download=file.replace(/.*\//,"").replace(/\.\w+$/,"")+".csv";a.click()}
