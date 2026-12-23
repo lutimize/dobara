@@ -101,8 +101,11 @@ class LocalModel:
         options = {"trust_remote_code": custom, "token": token}
         load = {"dtype": torch.bfloat16, "device_map": "cuda:0"}
         if quant == "4bit":
+            # Patram's code casts pixels to the vision tower's weight dtype, so the tower (0.8 GB) stays in BF16.
+            keep = ["vision_tower", "adapter", "lm_head"] if custom else None
             load["quantization_config"] = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
-                                                             bnb_4bit_compute_dtype=torch.bfloat16)
+                                                             bnb_4bit_compute_dtype=torch.bfloat16,
+                                                             llm_int8_skip_modules=keep)
         self.torch = torch
         self.processor = AutoProcessor.from_pretrained(repo, **options)
         self.model = AutoModelForImageTextToText.from_pretrained(repo, **options, **load).eval()
