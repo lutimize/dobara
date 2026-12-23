@@ -10,11 +10,13 @@ An admission office copies marks from thousands of scanned marksheets into its s
 
 A marksheet carries its own check. The same mark is printed in figures and in words, theory and practical add up to it, and all marks add up to the grand total.
 
-Dobara asks Patram 1.5 two different questions about the page: copy the figures, then copy only the words. When something is still open it asks a third, about an enlarged part. The model never judges itself and is never asked for a confidence. Fewer than 50 lines of plain code compare the answers:
+Dobara asks Patram 1.5 two different questions about the page: copy the figures, then copy only the words. When something is still open it asks a third, about an enlarged part. The model never judges itself and is never asked for a confidence. About 50 lines of plain code compare the answers:
 
-- **Accept:** two confirmations, from another printed place or from the same place in a second look, and no place that contradicts the value.
-- **Send for review:** one confirmation only, or a contradiction. The person sees every reading and its place.
+- **Accept:** two confirmations that come from two separate looks, and no printed place that contradicts the value.
+- **Send for review:** support from one look only, or a contradiction. When marks on a page disagree, the name, roll number and year are sent along. The person sees every reading and its place.
 - **Abstain:** nothing readable, or not a marksheet.
+
+The two-look rule came from the development pages. On a bad photocopy the comparison model invented a table in the enlarged look: a subject called "Welding" and four rows of 84, in figures, in words and as a sum. Those rows agreed with themselves perfectly. Agreement inside one answer is therefore worth nothing.
 
 A page that prints 54 in figures and "forty five" in words goes to a person even if it was read perfectly.
 

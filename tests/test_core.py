@@ -120,7 +120,7 @@ def test_receipt_needs_a_second_look_even_when_the_sum_fits():
 
 
 def test_one_look_that_fits_itself_is_not_enough():
-    """Seen with a real model on a bad photocopy: the enlarged look returned 84 for every row, in figures, words and sums."""
+    """Seen with a real model on a bad photocopy: the enlarged look returned 84 for four rows, in figures, words and sums."""
     looks = page()
     invented = {"rows": [{"subject": "CHEMISTRY", "theory": "54", "practical": "30", "total": "84", "total_in_words": "EIGHTY FOUR"}]}
     out, _ = marksheet.judge({**looks, 3: invented})

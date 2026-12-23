@@ -102,7 +102,7 @@ class Desk(BaseHTTPRequestHandler):
         pass
 
 
-PAGES = json.loads((ROOT / "data/marksheets/test/truth.json").read_text(encoding="utf-8"))
+PAGES = [p for split in ("test", "dev") for p in json.loads((ROOT / "data/marksheets" / split / "truth.json").read_text(encoding="utf-8"))]
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
