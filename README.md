@@ -137,7 +137,7 @@ Seen with the comparison reader on the development pages:
 - If a wrong mark was printed the same way everywhere, Dobara accepts it. It checks reading, not honesty. It is not a forgery detector.
 - The three looks come from one model. Different questions make the same mistake less likely, not impossible.
 - Marks in words are read in English only. A sheet with Hindi words falls back to the other checks, and more goes to a person.
-- The note about instructions on a page is found with a short word list. Marks are safe without it, because no sentence can add a confirmation by itself, but the note can miss an order in other words.
+- The note about instructions on a page is found with a short word list. It can miss an order in other words. A model that obeyed such an order in two looks would also get wrong marks accepted. That did not happen on the pages read so far.
 - All marksheets are synthetic. Real scans will be harder.
 
 ## Data and licences
