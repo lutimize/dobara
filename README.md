@@ -150,6 +150,18 @@ How to read it:
 `results/patram-test.json` lists every wrong value and every decision. The 38 development pages are in `results/patram-dev.md`.
 
 <!-- COMPARISON -->
+### The same rules with another reader
+
+Qwen3-VL-4B-Instruct, 4-bit, read the same test pages with the same prompts and rules. It shows how much of the result comes from the method and not from one model.
+
+| Wrong among accepted | One read | Asked twice | Dobara | Sent to a person by Dobara |
+| --- | --- | --- | --- | --- |
+| Marksheets, Patram 1.5 7B | 44 of 864 | 23 of 832 | 0 of 769 | 14.6% |
+| Marksheets, Qwen3-VL-4B | 46 of 862 | 21 of 826 | 2 of 789 | 12.3% |
+| Receipts, Patram 1.5 7B | 7 of 309 | 4 of 283 | 5 of 285 | 10.7% |
+| Receipts, Qwen3-VL-4B | 5 of 314 | 5 of 309 | 5 of 310 | 2.8% |
+
+With Qwen two wrong marksheet values got through, one on a blurred page and one on a photocopy. The method cuts silent errors sharply with both readers. It does not make them impossible. All numbers: `results/qwen3vl-4b-test.md`, or `python evaluate.py --reader qwen3vl-4b`.
 <!-- /COMPARISON -->
 <!-- /RESULTS -->
 
