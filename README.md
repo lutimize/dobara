@@ -2,7 +2,7 @@
 
 Dobara reads Indian marksheets with Patram 1.5 and accepts a value only when a second, separate reading of the page confirms it.
 
-**[Open the desk](https://lutimize.github.io/dobara/)** with the 90 test pages and Patram's recorded readings. [Video, under 3 minutes](YOUTUBE_URL). [Write-up, 2 pages](docs/Dobara_writeup.pdf).
+**[Open the desk](https://lutimize.github.io/dobara/)** with the 90 test pages and Patram's recorded readings. [Video, under 3 minutes](https://www.youtube.com/watch?v=y-KL-JAsQ4U). [Write-up, 2 pages](docs/Dobara_writeup.pdf).
 
 ![A page whose figures and words disagree: five values go to a person](docs/screen.png)
 
