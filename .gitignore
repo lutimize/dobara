@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+.env
+# CORD v2 is fetched by data/get_cord.py, not redistributed here
+data/cord/

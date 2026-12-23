@@ -1,0 +1,11 @@
+# Replaying the recordings and running the tests needs only Pillow (and pytest).
+pillow>=11,<14
+pytest>=8,<10
+# Reading pages live with Patram 1.5. Install torch 2.10 for your CUDA version first.
+transformers==4.57.6
+accelerate>=1.0,<2
+bitsandbytes>=0.45,<1
+einops>=0.8,<1
+huggingface-hub>=0.34,<1
+# data/get_cord.py
+pyarrow>=18

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dobara: marksheet desk</title>
+<style>
+:root{--ink:#1f2328;--soft:#6b6963;--line:#e6e4de;--paper:#fbfaf7;--ok:#2f6137;--okb:#ebf2ea;--ask:#8a5a00;--askb:#fbf2d9;--no:#6b6963;--nob:#efede8;--bad:#9f2f2d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 "Segoe UI Variable Text","Segoe UI","Helvetica Neue",sans-serif}
+button,select,input{font:inherit;color:inherit}
+header{display:flex;gap:24px;align-items:baseline;padding:20px 28px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+h1{font:600 24px/1.1 Georgia,serif;letter-spacing:-.02em;margin:0}
+header p{margin:0;color:var(--soft)}
+.reader{margin-left:auto;color:var(--soft);font-size:13px}
+main{display:grid;grid-template-columns:minmax(210px,240px) minmax(320px,1fr) minmax(480px,1.15fr);height:calc(100vh - 66px)}
+nav{border-right:1px solid var(--line);overflow:auto;padding:12px 10px}
+nav button{display:flex;width:100%;justify-content:space-between;gap:8px;padding:8px 10px;border:0;background:none;border-radius:6px;text-align:left;cursor:pointer}
+nav button:hover{background:#f1efe9}
+nav button[aria-current=true]{background:#1f2328;color:#fff}
+nav small{color:var(--soft);white-space:nowrap}nav [aria-current=true] small{color:#d9d6cd}
+.sheet{overflow:auto;padding:20px;background:#efede6}
+.sheet img{width:100%;display:block;border:1px solid var(--line);background:#fff}
+.read{overflow:auto;padding:22px 28px 60px;background:#fff;border-left:1px solid var(--line)}
+.sum{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:6px}
+.sum h2{font:600 21px/1.25 Georgia,serif;margin:0;letter-spacing:-.01em}
+.meta{color:var(--soft);font-size:13px;margin:0 0 16px}
+.note{background:var(--askb);color:#5e3d00;padding:10px 14px;border-radius:6px;margin:0 0 14px}
+.row{display:grid;grid-template-columns:150px 92px 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line);align-items:start}
+.row .label{font-weight:600}
+.row .value{font-size:21px;line-height:1.2;font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.row.text{grid-template-columns:150px 1fr}
+.row.text .value{font-size:17px}
+.places{display:flex;flex-wrap:wrap;gap:6px}
+.place{font-size:13px;padding:2px 8px;border-radius:4px;background:var(--okb);color:var(--ok)}
+.place.off{background:#fdebec;color:var(--bad)}
+.why{grid-column:2/-1;color:var(--ask);font-size:14px}
+.row.review{background:linear-gradient(var(--askb),var(--askb)) no-repeat -28px 0/calc(100% + 56px) 100%;box-shadow:-28px 0 var(--askb),28px 0 var(--askb)}
+.row.abstain .value{color:var(--no);font-weight:400;font-size:15px}
+.fix{grid-column:2/-1;display:flex;gap:8px}
+.fix input{width:150px;padding:6px 9px;border:1px solid #cfc8b4;border-radius:5px;background:#fff}
+.btn{padding:6px 13px;border:1px solid var(--ink);border-radius:5px;background:var(--ink);color:#fff;cursor:pointer}
+.btn.plain{background:#fff;color:var(--ink);border-color:#cbc8c0}
+.btn:disabled{opacity:.45;cursor:default}
+.person{color:var(--soft);font-size:13px}
+:focus-visible{outline:2px solid #1f6c9f;outline-offset:2px}
+.empty{color:var(--soft);max-width:44ch}
+@media(max-width:1080px){main{grid-template-columns:1fr;height:auto}nav{display:flex;gap:6px;border:0;border-bottom:1px solid var(--line)}nav button{width:auto;white-space:nowrap}.read{border:0;padding:20px}.sheet{max-height:60vh}}
+@media(max-width:560px){.row{grid-template-columns:1fr auto;gap:6px 12px}.places,.why,.fix{grid-column:1/-1}.row.text{grid-template-columns:1fr}.row.review{background:var(--askb);box-shadow:-20px 0 var(--askb),20px 0 var(--askb)}.reader{margin:0}}
+</style>
+<header><h1>Dobara</h1><p>A value is accepted only when a second reading of the page confirms it.</p><span class="reader" id="reader"></span></header>
+<main>
+<nav id="list" aria-label="Pages"></nav>
+<div class="sheet"><img id="image" alt="The scanned marksheet"></div>
+<section class="read" id="read" aria-live="polite"></section>
+</main>
+<script>
+const $=id=>document.getElementById(id), el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+const PLACES={figures:"In figures",words:"In words",parts:"Theory + practical",column:"Adds up to the total",printed:"Read twice","pass rule":"Pass rule"}
+const LABELS={name:"Candidate",roll_no:"Roll number",year:"Year",grand_total:"Grand total",result:"Result"}
+const ORDER=["name","roll_no","year"], LAST=["grand_total","result"]
+const TEXT=["name","roll_no","year","result"]
+let current=null, people={}
+const label=f=>LABELS[f]||f.slice(6).toLowerCase().replace(/^./,c=>c.toUpperCase())
+async function start(){
+  const r=await (await fetch("/api/pages")).json()
+  $("reader").textContent=(r.live?"Reading live with ":"Recorded reading by ")+r.model
+  if(!r.pages.length){$("read").append(el("p","empty","No page has been read with "+r.model+" yet. Run evaluate.py with --live first."));return}
+  if(r.live){const b=el("button","", "Add a page");const f=el("input");f.type="file";f.accept="image/*";f.hidden=true;b.onclick=()=>f.click();f.onchange=()=>f.files[0]&&add(f.files[0]);$("list").append(b,f)}
+  for(const p of r.pages){const b=el("button");b.append(el("span","",p.condition.replace(/^./,c=>c.toUpperCase())+" "+p.file.match(/-(\d+)-/)[1]),el("small","",p.review?p.review+" to check":"clear"));b.onclick=()=>open_(p,b);b.dataset.file=p.file;$("list").append(b)}
+  const want=[...document.querySelectorAll("nav button[data-file]")];(want.find(b=>b.dataset.file===location.hash.slice(1))||want[0]).click()
+}
+function mark(b){document.querySelectorAll("nav button").forEach(x=>x.setAttribute("aria-current",x===b))}
+async function open_(p,b){mark(b);location.hash=p.file;$("image").src="/page/"+p.file;const r=await fetch("/api/read?file="+encodeURIComponent(p.file));show(await r.json(),p.file)}
+async function add(file){mark(null);$("image").src=URL.createObjectURL(file);$("read").replaceChildren(el("p","empty","Reading the page. This takes a few seconds for each look."));const r=await fetch("/api/read",{method:"POST",body:file});show(await r.json(),file.name)}
+function show(d,file){
+  current={d,file};const box=$("read");box.replaceChildren()
+  if(d.error){box.append(el("p","empty",d.error));return}
+  const key=f=>{const a=ORDER.indexOf(f.field),z=LAST.indexOf(f.field);return a>=0?a:z>=0?90+z:50}
+  const done=people[file]||={}
+  const rows=[...d.fields].sort((a,b)=>key(a)-key(b)), open=rows.filter(f=>f.status!=="accept"&&!(f.field in done))
+  const top=el("div","sum");top.append(el("h2","",open.length?open.length+(open.length>1?" values need":" value needs")+" a person":"Ready to file"))
+  const save=el("button","btn plain","Save as CSV");save.disabled=open.length>0;save.onclick=()=>csv(rows,done,file);top.append(save)
+  box.append(top,el("p","meta",`${rows.length-rows.filter(f=>f.status!=="accept").length} of ${rows.length} accepted. ${d.calls} looks at the page, ${d.seconds} s.`))
+  if(d.note)box.append(el("p","note","The page contains an instruction, which was not followed: “"+d.note+"”"))
+  for(const f of rows)box.append(row(f,done))
+}
+function row(f,done){
+  const byPerson=f.field in done, r=el("div","row "+(byPerson?"":f.status)+(TEXT.includes(f.field)?" text":""))
+  r.append(el("div","label",label(f.field)),el("div","value",byPerson?done[f.field]:f.value??"Not readable"))
+  if(!TEXT.includes(f.field)){const p=el("div","places");for(const e of f.evidence){const agree=e.values.includes(f.value);p.append(el("span","place"+(agree?"":" off"),PLACES[e.place]+(agree?"":": "+e.values[0])))}r.append(p)}
+  if(byPerson)r.append(el("div","why person","Entered by a person"))
+  else if(f.status!=="accept"){
+    r.append(el("div","why",f.status==="abstain"?"Nothing readable here. Look at the page and type it in.":f.reasons.map(plain).join(" ")))
+    const w=el("form","fix"),i=el("input");i.value=f.value??"";i.setAttribute("aria-label",label(f.field)+", checked by a person")
+    w.append(i,el("button","btn","Confirm"));w.onsubmit=e=>{e.preventDefault();if(i.value.trim()){done[f.field]=i.value.trim();show(current.d,current.file)}};r.append(w)}
+  return r}
+function plain(x){const m=x.match(/^(.+?) says (.+), not (.+)$/);if(m)return ({figures:"The figures say ",words:"The words say ",parts:"Theory and practical add up to ",column:"The subject totals add up to ",printed:"The page says ","pass rule":"By the pass rule the result is "}[m[1]]||m[1]+": ")+m[2]+", the rest of the page says "+m[3]+"."
+  return "It was read only once."}
+function csv(rows,done,file){const q=s=>'"'+String(s??"").replace(/^[=+\-@]/,"'$&").replace(/"/g,'""')+'"'
+  const t=["file,field,value,decided_by,evidence",...rows.map(f=>[file,label(f.field),done[f.field]??f.value,f.field in done?"person":"confirmed twice",f.evidence.map(e=>e.place+"="+e.values.join("/")).join("; ")].map(q).join(","))].join("\r\n")
+  const a=el("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+t],{type:"text/csv"}));a.download=file.replace(/.*\//,"").replace(/\.\w+$/,"")+".csv";a.click()}
+start()
+</script>

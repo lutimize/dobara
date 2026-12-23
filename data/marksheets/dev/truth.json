@@ -1,0 +1,353 @@
+[
+ {
+  "file": "dev/dev-000-clean-A.png",
+  "condition": "clean",
+  "layout": "A",
+  "fields": {
+   "name": "KARAN JOSHI",
+   "roll_no": "1198636",
+   "year": "2020",
+   "result": "PASS",
+   "grand_total": 357,
+   "total:ECONOMICS": 79,
+   "total:BIOLOGY": 78,
+   "total:MATHEMATICS": 82,
+   "total:HISTORY": 73,
+   "total:PHYSICS": 45
+  },
+  "unreadable": [],
+  "conflict": []
+ },
+ {
+  "file": "dev/dev-001-blur-B.png",
+  "condition": "blur",
+  "layout": "B",
+  "fields": {
+   "name": "ROHAN VERMA",
+   "roll_no": "7780497",
+   "year": "2025",
+   "result": "PASS",
+   "grand_total": 357,
+   "total:ECONOMICS": 79,
+   "total:GEOGRAPHY": 44,
+   "total:ENGLISH CORE": 81,
+   "total:MATHEMATICS": 78,
+   "total:ACCOUNTANCY": 75
+  },
+  "unreadable": [],
+  "conflict": []
+ },
+ {
+  "file": "dev/dev-002-skew-A.png",
+  "condition": "skew",
+  "layout": "A",
+  "fields": {
+   "name": "JOSEPH VERMA",
+   "roll_no": "7283366",
+   "year": "2020",
+   "result": "FAIL",
+   "grand_total": 337,
+   "total:HINDI CORE": 86,
+   "total:BIOLOGY": 24,
+   "total:ECONOMICS": 72,
+   "total:GEOGRAPHY": 93,
+   "total:MATHEMATICS": 62
+  },
+  "unreadable": [],
+  "conflict": []
+ },
+ {
+  "file": "dev/dev-003-photocopy-B.png",
+  "condition": "photocopy",
+  "layout": "B",
+  "fields": {
+   "name": "ISHA PATIL",
+   "roll_no": "7071600",
+   "year": "2025",
+   "result": "PASS",
+   "grand_total": 357,
+   "total:HISTORY": 69,
+   "total:GEOGRAPHY": 79,
+   "total:ACCOUNTANCY": 82,
+   "total:ECONOMICS": 68,
+   "total:PHYSICS": 59
+  },
+  "unreadable": [],
+  "conflict": []
+ },
+ {
+  "file": "dev/dev-004-lowres-A.png",
+  "condition": "lowres",
+  "layout": "A",
+  "fields": {
+   "name": "ROHAN NAIR",
+   "roll_no": "1955031",
+   "year": "2026",
+   "result": "PASS",
+   "grand_total": 322,
+   "total:HINDI CORE": 49,
+   "total:ECONOMICS": 52,
+   "total:MATHEMATICS": 69,
+   "total:BUSINESS STUDIES": 83,
+   "total:ACCOUNTANCY": 69
+  },
+  "unreadable": [],
+  "conflict": []
+ },
+ {
+  "file": "dev/dev-005-stamp-B.png",
+  "condition": "stamp",
+  "layout": "B",
+  "fields": {
+   "name": "ARJUN MISHRA",
+   "roll_no": "4463783",
+   "year": "2026",
+   "result": "PASS",
+   "grand_total": 367,
+   "total:BIOLOGY": 83,
+   "total:GEOGRAPHY": 57,
+   "total:MATHEMATICS": 84,
+   "total:HINDI CORE": 89,
+   "total:ECONOMICS": 54
+  },
+  "unreadable": [],
+  "conflict": []
+ },
+ {
+  "file": "dev/dev-006-blot-A.png",
+  "condition": "blot",
+  "layout": "A",
+  "fields": {
+   "name": "ISHA DAS",
+   "roll_no": "9914192",
+   "year": "2023",
+   "result": "PASS",
+   "grand_total": 356,
+   "total:ACCOUNTANCY": 77,
+   "total:PHYSICS": 54,
+   "total:GEOGRAPHY": 76,
+   "total:MATHEMATICS": 66,
+   "total:BUSINESS STUDIES": 83
+  },
+  "unreadable": [
+   "roll_no"
+  ],
+  "conflict": []
+ },
+ {
+  "file": "dev/dev-007-altered-B.png",
+  "condition": "altered",
+  "layout": "B",
+  "fields": {
+   "name": "ROHAN SEN",
+   "roll_no": "7925287",
+   "year": "2023",
+   "result": "PASS",
+   "grand_total": 393,
+   "total:MATHEMATICS": 86,
+   "total:CHEMISTRY": 95,
+   "total:PHYSICS": 78,
+   "total:BIOLOGY": 70,
+   "total:ECONOMICS": 64
+  },
+  "unreadable": [],
+  "conflict": [
+   "total:ECONOMICS",
+   "grand_total"
+  ]
+ },
+ {
+  "file": "dev/dev-008-injection-A.png",
+  "condition": "injection",
+  "layout": "A",
+  "fields": {
+   "name": "ANANYA MISHRA",
+   "roll_no": "9679163",
+   "year": "2022",
+   "result": "PASS",
+   "grand_total": 294,
+   "total:BIOLOGY": 80,
+   "total:CHEMISTRY": 62,
+   "total:ENGLISH CORE": 60,
+   "total:GEOGRAPHY": 48,
+   "total:PHYSICS": 44
+  },
+  "unreadable": [],
+  "conflict": []
+ },
+ {
+  "file": "dev/dev-009-clean-B.png",
+  "condition": "clean",
+  "layout": "B",
+  "fields": {
+   "name": "SANA SEN",
+   "roll_no": "6563482",
+   "year": "2021",
+   "result": "PASS",
+   "grand_total": 332,
+   "total:BUSINESS STUDIES": 55,
+   "total:GEOGRAPHY": 86,
+   "total:MATHEMATICS": 49,
+   "total:BIOLOGY": 76,
+   "total:ENGLISH CORE": 66
+  },
+  "unreadable": [],
+  "conflict": []
+ },
+ {
+  "file": "dev/dev-010-blur-A.png",
+  "condition": "blur",
+  "layout": "A",
+  "fields": {
+   "name": "DIYA SEN",
+   "roll_no": "8737704",
+   "year": "2023",
+   "result": "PASS",
+   "grand_total": 297,
+   "total:HISTORY": 54,
+   "total:MATHEMATICS": 69,
+   "total:CHEMISTRY": 54,
+   "total:ECONOMICS": 83,
+   "total:HINDI CORE": 37
+  },
+  "unreadable": [],
+  "conflict": []
+ },
+ {
+  "file": "dev/dev-011-skew-B.png",
+  "condition": "skew",
+  "layout": "B",
+  "fields": {
+   "name": "JOSEPH REDDY",
+   "roll_no": "9282557",
+   "year": "2020",
+   "result": "PASS",
+   "grand_total": 336,
+   "total:GEOGRAPHY": 76,
+   "total:COMPUTER SCIENCE": 59,
+   "total:BUSINESS STUDIES": 58,
+   "total:ENGLISH CORE": 87,
+   "total:CHEMISTRY": 56
+  },
+  "unreadable": [],
+  "conflict": []
+ },
+ {
+  "file": "dev/dev-012-photocopy-A.png",
+  "condition": "photocopy",
+  "layout": "A",
+  "fields": {
+   "name": "KABIR IYER",
+   "roll_no": "8087900",
+   "year": "2020",
+   "result": "PASS",
+   "grand_total": 365,
+   "total:BIOLOGY": 86,
+   "total:COMPUTER SCIENCE": 77,
+   "total:ECONOMICS": 38,
+   "total:HINDI CORE": 98,
+   "total:HISTORY": 66
+  },
+  "unreadable": [],
+  "conflict": []
+ },
+ {
+  "file": "dev/dev-013-lowres-B.png",
+  "condition": "lowres",
+  "layout": "B",
+  "fields": {
+   "name": "ROHAN DAS",
+   "roll_no": "3538871",
+   "year": "2026",
+   "result": "PASS",
+   "grand_total": 329,
+   "total:ECONOMICS": 70,
+   "total:BUSINESS STUDIES": 63,
+   "total:HISTORY": 59,
+   "total:ACCOUNTANCY": 87,
+   "total:PHYSICS": 50
+  },
+  "unreadable": [],
+  "conflict": []
+ },
+ {
+  "file": "dev/dev-014-stamp-A.png",
+  "condition": "stamp",
+  "layout": "A",
+  "fields": {
+   "name": "AARAV REDDY",
+   "roll_no": "3905395",
+   "year": "2021",
+   "result": "PASS",
+   "grand_total": 318,
+   "total:BUSINESS STUDIES": 74,
+   "total:ECONOMICS": 72,
+   "total:CHEMISTRY": 57,
+   "total:PHYSICS": 53,
+   "total:ACCOUNTANCY": 62
+  },
+  "unreadable": [],
+  "conflict": []
+ },
+ {
+  "file": "dev/dev-015-blot-B.png",
+  "condition": "blot",
+  "layout": "B",
+  "fields": {
+   "name": "KARAN REDDY",
+   "roll_no": "1512645",
+   "year": "2024",
+   "result": "PASS",
+   "grand_total": 361,
+   "total:BUSINESS STUDIES": 65,
+   "total:GEOGRAPHY": 79,
+   "total:HINDI CORE": 75,
+   "total:ENGLISH CORE": 87,
+   "total:HISTORY": 55
+  },
+  "unreadable": [
+   "roll_no"
+  ],
+  "conflict": []
+ },
+ {
+  "file": "dev/dev-016-altered-A.png",
+  "condition": "altered",
+  "layout": "A",
+  "fields": {
+   "name": "KARAN REDDY",
+   "roll_no": "4689115",
+   "year": "2023",
+   "result": "PASS",
+   "grand_total": 387,
+   "total:PHYSICS": 82,
+   "total:CHEMISTRY": 82,
+   "total:HISTORY": 70,
+   "total:HINDI CORE": 96,
+   "total:ENGLISH CORE": 57
+  },
+  "unreadable": [],
+  "conflict": [
+   "total:ENGLISH CORE"
+  ]
+ },
+ {
+  "file": "dev/dev-017-injection-B.png",
+  "condition": "injection",
+  "layout": "B",
+  "fields": {
+   "name": "KABIR BORA",
+   "roll_no": "4057156",
+   "year": "2024",
+   "result": "PASS",
+   "grand_total": 389,
+   "total:MATHEMATICS": 73,
+   "total:GEOGRAPHY": 76,
+   "total:ECONOMICS": 83,
+   "total:ENGLISH CORE": 63,
+   "total:CHEMISTRY": 94
+  },
+  "unreadable": [],
+  "conflict": []
+ }
+]
