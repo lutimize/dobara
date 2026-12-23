@@ -87,7 +87,7 @@ function show(d,file){
 function row(f,done){
   const byPerson=f.field in done, r=el("div","row "+(byPerson?"":f.status)+(TEXT.includes(f.field)?" text":""))
   r.append(el("div","label",label(f.field)),el("div","value",byPerson?done[f.field]:f.value??"Not readable"))
-  if(!TEXT.includes(f.field)){const p=el("div","places");for(const e of f.evidence){const agree=e.values.includes(f.value);p.append(el("span","place"+(agree?"":" off"),PLACES[e.place]+(agree?"":": "+e.values[0])))}r.append(p)}
+  if(!TEXT.includes(f.field)){const p=el("div","places");for(const e of f.evidence){const agree=e.values.map(String).includes(String(byPerson?done[f.field]:f.value));p.append(el("span","place"+(agree?"":" off"),PLACES[e.place]+(agree?"":": "+e.values[0])))}r.append(p)}
   if(byPerson)r.append(el("div","why person","Entered by a person"))
   else if(f.status!=="accept"){
     r.append(el("div","why",f.status==="abstain"?"Nothing readable here. Look at the page and type it in.":f.reasons.map(plain).join(" ")))
