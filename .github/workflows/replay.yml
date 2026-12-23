@@ -1,0 +1,17 @@
+# Runs the tests, repeats the published Patram numbers from the recorded answers and compares them line by line.
+name: Repeat the numbers
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install "pillow>=11,<14" "pytest>=8,<10" pyarrow huggingface-hub
+      - run: python -m pytest -q tests
+      - run: python data/get_cord.py
+      - run: python evaluate.py --reader patram
+      - run: git diff --exit-code results/patram-test.md

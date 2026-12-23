@@ -70,7 +70,7 @@ async function start(){
   const want=[...document.querySelectorAll("nav button[data-file]")];(want.find(b=>b.dataset.file===location.hash.slice(1))||want[0]).click()
 }
 function mark(b){document.querySelectorAll("nav button").forEach(x=>x.setAttribute("aria-current",x===b))}
-async function open_(p,b){mark(b);location.hash=p.file;$("image").src="/page/"+p.file;const r=await fetch("/api/read?file="+encodeURIComponent(p.file));show(await r.json(),p.file)}
+async function open_(p,b){mark(b);$("read").scrollTop=0;location.hash=p.file;$("image").src="/page/"+p.file;const r=await fetch("/api/read?file="+encodeURIComponent(p.file));show(await r.json(),p.file)}
 async function add(file){mark(null);$("image").src=URL.createObjectURL(file);$("read").replaceChildren(el("p","empty","Reading the page. This takes a few seconds for each look."));const r=await fetch("/api/read",{method:"POST",body:file});show(await r.json(),file.name)}
 function show(d,file){
   current={d,file};const box=$("read");box.replaceChildren()

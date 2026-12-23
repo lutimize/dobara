@@ -3,3 +3,4 @@ __pycache__/
 .env
 # CORD v2 is fetched by data/get_cord.py, not redistributed here
 data/cord/
+site/

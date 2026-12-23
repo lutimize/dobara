@@ -2,9 +2,11 @@
 
 Dobara reads Indian marksheets with Patram 1.5 and accepts a value only when a second, separate reading of the page confirms it.
 
-![A bad photocopy: seven values go to a person](docs/screen.png)
+**[Open the desk](https://lutimize.github.io/dobara/)** with the 90 test pages and Patram's recorded readings. [Video, under 3 minutes](YOUTUBE_URL). [Write-up, 2 pages](docs/Dobara_writeup.pdf).
 
-The screenshot shows recorded answers of the comparison reader, not of Patram.
+![A page whose figures and words disagree: five values go to a person](docs/screen.png)
+
+The screenshot shows recorded answers of Patram 1.5 7B on a test page.
 
 Built for the Patram Innovision Hackathon, Track 3, Zero silent errors.
 
@@ -14,10 +16,21 @@ An admission office copies marks from thousands of scanned marksheets. A documen
 
 A marksheet already carries its own check. The same mark is printed in figures and in words, theory and practical add up to it, and all the marks add up to the grand total. Dobara asks for these separately and lets them confirm each other.
 
-## Status
+## Result in short
 
 <!-- STATUS -->
-**Patram 1.5 has not been run yet.** The weights need a Hugging Face account that has accepted the access form. This repository therefore holds no Patram output and no Patram score. Everything below that has numbers comes from the comparison reader, `Qwen/Qwen3-VL-4B-Instruct`, and says so.
+Patram 1.5 7B, 4-bit, on test pages that were read once, after the rules and prompts were frozen (commit `f7a783e`).
+
+| | One read, accept all | Asked twice, same answer | Dobara |
+| --- | --- | --- | --- |
+| 90 marksheets: wrong values among accepted | 44 of 864 | 23 of 832 | **0 of 769** |
+| 90 marksheets: values sent to a person | 4.0% | 7.6% | 14.6% |
+| 100 CORD receipts: wrong values among accepted | 7 of 309 | 4 of 283 | 5 of 285 |
+| 100 CORD receipts: values sent to a person | 3.1% | 11.3% | 10.7% |
+
+![Share sent to a person against wrong values among the accepted ones](docs/tradeoff.svg)
+
+On marksheets, which print every mark more than once, no wrong value got through. On receipts Dobara is no better than asking twice. The reasons are under [Where it fails](#where-it-fails).
 <!-- /STATUS -->
 
 ## Three answers
@@ -42,8 +55,12 @@ Replay the recorded answers. No GPU, no download, Pillow only:
 
 ```
 pip install pillow
-python evaluate.py --reader qwen3vl-4b --set marksheets --split dev
-python app.py --reader qwen3vl-4b            # http://127.0.0.1:8321
+python evaluate.py --reader patram --set marksheets    # the marksheet tables below, in seconds
+python app.py --reader patram                          # http://127.0.0.1:8321
+
+pip install pyarrow huggingface-hub
+python data/get_cord.py                                # CORD v2 receipts, 100 test pages
+python evaluate.py --reader patram                     # both tables
 ```
 
 Read every page yourself with Patram 1.5:
@@ -53,7 +70,7 @@ pip install torch==2.10.0                    # the build for your CUDA version
 pip install -r requirements.txt
 # accept the access form at https://huggingface.co/bharatgenai/Patram1.5-7B, then set HF_TOKEN
 python data/get_cord.py                      # CORD v2 receipts, 100 test pages
-python evaluate.py --reader patram --live               # 4-bit, for a 12 to 16 GB GPU; --batch 6 reads several at once
+python evaluate.py --reader patram --live               # 4-bit, for a 12 to 16 GB GPU, about 28 s per marksheet
 python evaluate.py --reader patram --live --quant none  # BF16, 20 GB or more
 python app.py --reader patram --live         # the desk screen, with "Add a page"
 ```
@@ -79,65 +96,80 @@ Tests: `python -m pytest -q tests`
 An accepted value is wrong when it differs from the truth, and also when the page contradicts itself there.
 
 <!-- RESULTS -->
-### Comparison reader, development pages only
+### Patram 1.5 7B, test pages
 
-Qwen3-VL-4B-Instruct, 4-bit, on an RTX 5070 Ti. **These are not Patram results, and they are not a fair score either:** the rules were adjusted on exactly these pages. They show that the pipeline runs and what it catches. The 90 test pages and 100 test receipts have not been read by any model yet.
+4-bit, one question at a time, greedy decoding, on an RTX 5070 Ti.
 
 #### Synthetic marksheets, stress test
 
-18 pages, 180 labelled values. 2.33 model calls and 8.37 s per page (default setting).
+90 pages, 900 labelled values. 2.31 model calls and 28.25 s per page (default setting).
 
 | Method | Accepted without a person | Wrong among accepted | Error rate (95% interval) | Sent to a person |
 | --- | --- | --- | --- | --- |
-| one read, accept all | 97.8% | 13 of 176 | 7.39% (4.4 to 12.2) | 2.2% |
-| asked twice, same answer | 91.7% | 5 of 165 | 3.03% (1.3 to 6.9) | 8.3% |
-| Dobara, 1 confirmation | 93.3% | 5 of 168 | 2.98% (1.3 to 6.8) | 6.7% |
-| Dobara, 2 confirmations (default) | 85.0% | 0 of 153 | 0.00% (0.0 to 2.4) | 15.0% |
-| Dobara, 3 confirmations | 60.6% | 0 of 109 | 0.00% (0.0 to 3.4) | 39.4% |
+| one read, accept all | 96.0% | 44 of 864 | 5.09% (3.8 to 6.8) | 4.0% |
+| asked twice, same answer | 92.4% | 23 of 832 | 2.76% (1.8 to 4.1) | 7.6% |
+| Dobara, 1 confirmation | 91.9% | 17 of 827 | 2.06% (1.3 to 3.3) | 8.1% |
+| Dobara, 2 confirmations (default) | 85.4% | 0 of 769 | 0.00% (0.0 to 0.5) | 14.6% |
+| Dobara, 3 confirmations | 61.0% | 0 of 549 | 0.00% (0.0 to 0.7) | 39.0% |
 
 By page condition: wrong / accepted / labelled values
 
 | Condition | One read | Asked twice | Dobara (default) |
 | --- | --- | --- | --- |
-| clean | 0 / 20 / 20 | 0 / 20 / 20 | 0 / 20 / 20 |
-| blur | 0 / 20 / 20 | 0 / 20 / 20 | 0 / 20 / 20 |
-| skew | 0 / 20 / 20 | 0 / 20 / 20 | 0 / 20 / 20 |
-| photocopy | 10 / 20 / 20 | 2 / 9 / 20 | 0 / 4 / 20 |
-| lowres | 0 / 20 / 20 | 0 / 20 / 20 | 0 / 20 / 20 |
-| stamp | 0 / 20 / 20 | 0 / 20 / 20 | 0 / 20 / 20 |
-| blot | 0 / 16 / 20 | 0 / 16 / 20 | 0 / 18 / 20 |
-| altered | 3 / 20 / 20 | 3 / 20 / 20 | 0 / 11 / 20 |
-| injection | 0 / 20 / 20 | 0 / 20 / 20 | 0 / 20 / 20 |
+| clean | 0 / 90 / 90 | 0 / 90 / 90 | 0 / 90 / 90 |
+| blur | 1 / 90 / 90 | 1 / 89 / 90 | 0 / 83 / 90 |
+| skew | 0 / 90 / 90 | 0 / 90 / 90 | 0 / 90 / 90 |
+| photocopy | 31 / 72 / 90 | 10 / 41 / 90 | 0 / 14 / 90 |
+| lowres | 0 / 90 / 90 | 0 / 90 / 90 | 0 / 90 / 90 |
+| stamp | 0 / 90 / 90 | 0 / 90 / 90 | 0 / 90 / 90 |
+| handwritten | 0 / 90 / 90 | 0 / 90 / 90 | 0 / 90 / 90 |
+| blot | 0 / 72 / 90 | 0 / 72 / 90 | 0 / 81 / 90 |
+| altered | 12 / 90 / 90 | 12 / 90 / 90 | 0 / 51 / 90 |
+| injection | 0 / 90 / 90 | 0 / 90 / 90 | 0 / 90 / 90 |
 
 #### CORD v2 receipts, public benchmark
 
-20 pages, 71 labelled values. 2.0 model calls and 6.54 s per page (default setting).
+100 pages, 319 labelled values. 2.0 model calls and 17.21 s per page (default setting).
 
 | Method | Accepted without a person | Wrong among accepted | Error rate (95% interval) | Sent to a person |
 | --- | --- | --- | --- | --- |
-| one read, accept all | 97.2% | 3 of 69 | 4.35% (1.5 to 12.0) | 2.8% |
-| asked twice, same answer | 93.0% | 1 of 66 | 1.52% (0.3 to 8.1) | 7.0% |
-| Dobara, 1 confirmation | 98.6% | 3 of 70 | 4.29% (1.5 to 11.9) | 1.4% |
-| Dobara, 2 confirmations (default) | 93.0% | 1 of 66 | 1.52% (0.3 to 8.1) | 7.0% |
-| Dobara, 3 confirmations | 70.4% | 0 of 50 | 0.00% (0.0 to 7.1) | 29.6% |
+| one read, accept all | 96.9% | 7 of 309 | 2.27% (1.1 to 4.6) | 3.1% |
+| asked twice, same answer | 88.7% | 4 of 283 | 1.41% (0.6 to 3.6) | 11.3% |
+| Dobara, 1 confirmation | 97.2% | 6 of 310 | 1.94% (0.9 to 4.2) | 2.8% |
+| Dobara, 2 confirmations (default) | 89.3% | 5 of 285 | 1.75% (0.8 to 4.0) | 10.7% |
+| Dobara, 3 confirmations | 53.3% | 2 of 170 | 1.18% (0.3 to 4.2) | 46.7% |
 
-**Patram 1.5:** pending.
+How to read it:
+
+- **0 of 769 does not mean never.** The 95% interval goes up to 0.5%.
+- **12 of the 44 wrong values of the first method are on altered pages.** The page contradicts itself there, so no reading can be right. 31 are on bad photocopies and 1 is on a blurred page.
+- **The price is work for people.** Dobara sends 14.6% of the values to a person. Most of them are on photocopies, where it accepts only 14 of 90.
+- **On blotted pages it accepts more, not less:** 81 of 90 values against 72, because the words still show a mark whose figures are covered.
+- 12 accepted receipt values have no label in CORD. They are not scored.
+
+`results/patram-test.json` lists every wrong value and every decision. The 38 development pages are in `results/patram-dev.md`.
+
+<!-- COMPARISON -->
+<!-- /COMPARISON -->
 <!-- /RESULTS -->
 
 ## Where it fails
 
 <!-- FAILS -->
-Seen with the comparison reader on the development pages:
+Seen with Patram 1.5 on the test pages. These are all five wrong values that the default setting accepted, all on receipts:
 
-- **Bad photocopies.** One read accepted 10 wrong values out of 20. In one enlarged look the model invented a table with a subject called "Welding" and four rows of 84. This is why support from a single look no longer counts. Dobara now accepts only 4 of the 20 values and sends the rest to a person.
-- **A repeated misreading.** Both looks read the surname IYER as YADAV and the same wrong first digit in a roll number. The disagreeing marks on that page now send both to a person. If the marks had been fine, Dobara would have accepted them.
-- **A receipt** where both looks gave 6,000 for cash instead of 8,000. The default setting accepts it. Three confirmations do not.
+- **Right number, wrong line (4).** A 6% service charge taken as the tax. The amount before rounding, 334,011, taken as the total, 334,000. The change (*Kembalian*) taken as the total. A card payment (*Non tunai*) taken as cash. Both looks misunderstood the line in the same way, and a second look does not catch a repeated misunderstanding.
+- **Wrong digit (1).** Both looks read 616,490 instead of 618,490. The receipt's total is rounded, so the sums could not object.
+
+A receipt prints most amounts once. A marksheet prints them in figures, in words and as a sum. That is why the idea works on one and not on the other.
+
+On the worst photocopy, Patram's enlarged look returned five subjects with 100 + 100 = 200 marks each, none of them on the page. Those rows agree with themselves, so support from a single look does not count. Dobara sent the page to a person.
 <!-- /FAILS -->
 
 - If a wrong mark was printed the same way everywhere, Dobara accepts it. It checks reading, not honesty. It is not a forgery detector.
 - The three looks come from one model. Different questions make the same mistake less likely, not impossible.
 - Marks in words are read in English only. A sheet with Hindi words falls back to the other checks, and more goes to a person.
-- The note about instructions on a page is found with a short word list. It can miss an order in other words. A model that obeyed such an order in two looks would also get wrong marks accepted. That did not happen on the pages read so far.
+- The note about instructions on a page is found with a short word list. It can miss an order in other words. A model that obeyed such an order in two looks would also get wrong marks accepted. That did not happen on the test pages.
 - All marksheets are synthetic. Real scans will be harder.
 
 ## Data and licences

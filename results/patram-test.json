@@ -1,0 +1,10192 @@
+{
+ "marksheets": {
+  "pages": 90,
+  "methods": {
+   "one read, accept all": {
+    "asked": 900,
+    "accepted": 864,
+    "wrong": 44,
+    "accepted_unlabelled": 3,
+    "errors": [
+     [
+      "total:BUSINESS STUDIES",
+      87,
+      67
+     ],
+     [
+      "roll_no",
+      "5541943",
+      "5541933"
+     ],
+     [
+      "year",
+      "2026",
+      "1926"
+     ],
+     [
+      "total:COMPUTER SCIENCE",
+      70,
+      117
+     ],
+     [
+      "total:PHYSICS",
+      91,
+      123
+     ],
+     [
+      "total:BUSINESS STUDIES",
+      52,
+      96
+     ],
+     [
+      "roll_no",
+      "5373870",
+      "5373878"
+     ],
+     [
+      "total:COMPUTER SCIENCE",
+      88,
+      89
+     ],
+     [
+      "total:HISTORY",
+      77,
+      57
+     ],
+     [
+      "total:GEOGRAPHY",
+      53,
+      102
+     ],
+     [
+      "name",
+      "ROHAN GILL",
+      "MOHAN GILL"
+     ],
+     [
+      "grand_total",
+      279,
+      239
+     ],
+     [
+      "name",
+      "KARAN PATIL",
+      "KARAN PATEL"
+     ],
+     [
+      "roll_no",
+      "5182655",
+      "ST20055"
+     ],
+     [
+      "grand_total",
+      285,
+      250
+     ],
+     [
+      "total:HISTORY",
+      60,
+      65
+     ],
+     [
+      "total:MATHEMATICS",
+      71,
+      65
+     ],
+     [
+      "total:CHEMISTRY",
+      39,
+      65
+     ],
+     [
+      "total:ACCOUNTANCY",
+      50,
+      65
+     ],
+     [
+      "total:PHYSICS",
+      69,
+      71
+     ],
+     [
+      "name",
+      "NISHA JOSHI",
+      "NISHA JOSEPH"
+     ],
+     [
+      "roll_no",
+      "8413856",
+      "S413856"
+     ],
+     [
+      "name",
+      "AARAV PATIL",
+      "AARAY PATH"
+     ],
+     [
+      "year",
+      "2023",
+      "2021"
+     ],
+     [
+      "total:PHYSICS",
+      33,
+      87
+     ],
+     [
+      "total:GEOGRAPHY",
+      53,
+      69
+     ],
+     [
+      "total:BUSINESS STUDIES",
+      61,
+      55
+     ],
+     [
+      "total:ENGLISH CORE",
+      84,
+      114
+     ],
+     [
+      "total:CHEMISTRY",
+      36,
+      136
+     ],
+     [
+      "total:BIOLOGY",
+      68,
+      162
+     ],
+     [
+      "name",
+      "NISHA JOSHI",
+      "NISHA JOSEPH"
+     ],
+     [
+      "roll_no",
+      "8555534",
+      "455534"
+     ],
+     [
+      "total:BIOLOGY",
+      51,
+      61
+     ],
+     [
+      "grand_total",
+      338,
+      358
+     ],
+     [
+      "total:MATHEMATICS",
+      46,
+      66
+     ],
+     [
+      "total:ECONOMICS",
+      41,
+      61
+     ],
+     [
+      "grand_total",
+      301,
+      321
+     ],
+     [
+      "total:HINDI CORE",
+      40,
+      60
+     ],
+     [
+      "total:GEOGRAPHY",
+      22,
+      42
+     ],
+     [
+      "grand_total",
+      388,
+      426
+     ],
+     [
+      "total:ECONOMICS",
+      61,
+      99
+     ],
+     [
+      "total:HINDI CORE",
+      61,
+      71
+     ],
+     [
+      "total:BUSINESS STUDIES",
+      33,
+      53
+     ],
+     [
+      "total:CHEMISTRY",
+      56,
+      86
+     ]
+    ]
+   },
+   "asked twice, same answer": {
+    "asked": 900,
+    "accepted": 832,
+    "wrong": 23,
+    "accepted_unlabelled": 0,
+    "errors": [
+     [
+      "total:BUSINESS STUDIES",
+      87,
+      67
+     ],
+     [
+      "year",
+      "2026",
+      "1926"
+     ],
+     [
+      "roll_no",
+      "5373870",
+      "5373878"
+     ],
+     [
+      "name",
+      "ROHAN GILL",
+      "MOHAN GILL"
+     ],
+     [
+      "name",
+      "KARAN PATIL",
+      "KARAN PATEL"
+     ],
+     [
+      "name",
+      "NISHA JOSHI",
+      "NISHA JOSEPH"
+     ],
+     [
+      "roll_no",
+      "8413856",
+      "S413856"
+     ],
+     [
+      "name",
+      "AARAV PATIL",
+      "AARAY PATH"
+     ],
+     [
+      "year",
+      "2023",
+      "2021"
+     ],
+     [
+      "name",
+      "NISHA JOSHI",
+      "NISHA JOSEPH"
+     ],
+     [
+      "roll_no",
+      "8555534",
+      "455534"
+     ],
+     [
+      "total:BIOLOGY",
+      51,
+      61
+     ],
+     [
+      "grand_total",
+      338,
+      358
+     ],
+     [
+      "total:MATHEMATICS",
+      46,
+      66
+     ],
+     [
+      "total:ECONOMICS",
+      41,
+      61
+     ],
+     [
+      "grand_total",
+      301,
+      321
+     ],
+     [
+      "total:HINDI CORE",
+      40,
+      60
+     ],
+     [
+      "total:GEOGRAPHY",
+      22,
+      42
+     ],
+     [
+      "grand_total",
+      388,
+      426
+     ],
+     [
+      "total:ECONOMICS",
+      61,
+      99
+     ],
+     [
+      "total:HINDI CORE",
+      61,
+      71
+     ],
+     [
+      "total:BUSINESS STUDIES",
+      33,
+      53
+     ],
+     [
+      "total:CHEMISTRY",
+      56,
+      86
+     ]
+    ]
+   },
+   "Dobara, 1 confirmation": {
+    "asked": 900,
+    "accepted": 827,
+    "wrong": 17,
+    "accepted_unlabelled": 12,
+    "errors": [
+     [
+      "roll_no",
+      "5541943",
+      "5541933"
+     ],
+     [
+      "year",
+      "2026",
+      "1926"
+     ],
+     [
+      "roll_no",
+      "5373870",
+      "5373878"
+     ],
+     [
+      "total:GEOGRAPHY",
+      53,
+      59
+     ],
+     [
+      "name",
+      "KARAN PATIL",
+      "KARAN PATEL"
+     ],
+     [
+      "roll_no",
+      "5182655",
+      "ST20055"
+     ],
+     [
+      "total:HISTORY",
+      60,
+      50
+     ],
+     [
+      "total:MATHEMATICS",
+      71,
+      50
+     ],
+     [
+      "total:CHEMISTRY",
+      39,
+      65
+     ],
+     [
+      "total:ACCOUNTANCY",
+      50,
+      65
+     ],
+     [
+      "name",
+      "AARAV PATIL",
+      "AARAY PATH"
+     ],
+     [
+      "year",
+      "2023",
+      "2021"
+     ],
+     [
+      "total:PHYSICS",
+      33,
+      209
+     ],
+     [
+      "total:BIOLOGY",
+      65,
+      213
+     ],
+     [
+      "total:BUSINESS STUDIES",
+      61,
+      130
+     ],
+     [
+      "total:CHEMISTRY",
+      36,
+      140
+     ],
+     [
+      "total:BIOLOGY",
+      68,
+      150
+     ]
+    ]
+   },
+   "Dobara, 2 confirmations (default)": {
+    "asked": 900,
+    "accepted": 769,
+    "wrong": 0,
+    "accepted_unlabelled": 0,
+    "errors": []
+   },
+   "Dobara, 3 confirmations": {
+    "asked": 900,
+    "accepted": 549,
+    "wrong": 0,
+    "accepted_unlabelled": 0,
+    "errors": []
+   }
+  },
+  "conditions": {
+   "clean": {
+    "one read, accept all": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "asked twice, same answer": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 1 confirmation": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 2 confirmations (default)": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 3 confirmations": {
+     "asked": 90,
+     "accepted": 63,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    }
+   },
+   "blur": {
+    "one read, accept all": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 1,
+     "accepted_unlabelled": 0,
+     "errors": [
+      [
+       "total:BUSINESS STUDIES",
+       87,
+       67
+      ]
+     ]
+    },
+    "asked twice, same answer": {
+     "asked": 90,
+     "accepted": 89,
+     "wrong": 1,
+     "accepted_unlabelled": 0,
+     "errors": [
+      [
+       "total:BUSINESS STUDIES",
+       87,
+       67
+      ]
+     ]
+    },
+    "Dobara, 1 confirmation": {
+     "asked": 90,
+     "accepted": 86,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 2 confirmations (default)": {
+     "asked": 90,
+     "accepted": 83,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 3 confirmations": {
+     "asked": 90,
+     "accepted": 58,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    }
+   },
+   "skew": {
+    "one read, accept all": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "asked twice, same answer": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 1 confirmation": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 2 confirmations (default)": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 3 confirmations": {
+     "asked": 90,
+     "accepted": 63,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    }
+   },
+   "photocopy": {
+    "one read, accept all": {
+     "asked": 90,
+     "accepted": 72,
+     "wrong": 31,
+     "accepted_unlabelled": 3,
+     "errors": [
+      [
+       "roll_no",
+       "5541943",
+       "5541933"
+      ],
+      [
+       "year",
+       "2026",
+       "1926"
+      ],
+      [
+       "total:COMPUTER SCIENCE",
+       70,
+       117
+      ],
+      [
+       "total:PHYSICS",
+       91,
+       123
+      ],
+      [
+       "total:BUSINESS STUDIES",
+       52,
+       96
+      ],
+      [
+       "roll_no",
+       "5373870",
+       "5373878"
+      ],
+      [
+       "total:COMPUTER SCIENCE",
+       88,
+       89
+      ],
+      [
+       "total:HISTORY",
+       77,
+       57
+      ],
+      [
+       "total:GEOGRAPHY",
+       53,
+       102
+      ],
+      [
+       "name",
+       "ROHAN GILL",
+       "MOHAN GILL"
+      ],
+      [
+       "grand_total",
+       279,
+       239
+      ],
+      [
+       "name",
+       "KARAN PATIL",
+       "KARAN PATEL"
+      ],
+      [
+       "roll_no",
+       "5182655",
+       "ST20055"
+      ],
+      [
+       "grand_total",
+       285,
+       250
+      ],
+      [
+       "total:HISTORY",
+       60,
+       65
+      ],
+      [
+       "total:MATHEMATICS",
+       71,
+       65
+      ],
+      [
+       "total:CHEMISTRY",
+       39,
+       65
+      ],
+      [
+       "total:ACCOUNTANCY",
+       50,
+       65
+      ],
+      [
+       "total:PHYSICS",
+       69,
+       71
+      ],
+      [
+       "name",
+       "NISHA JOSHI",
+       "NISHA JOSEPH"
+      ],
+      [
+       "roll_no",
+       "8413856",
+       "S413856"
+      ],
+      [
+       "name",
+       "AARAV PATIL",
+       "AARAY PATH"
+      ],
+      [
+       "year",
+       "2023",
+       "2021"
+      ],
+      [
+       "total:PHYSICS",
+       33,
+       87
+      ],
+      [
+       "total:GEOGRAPHY",
+       53,
+       69
+      ],
+      [
+       "total:BUSINESS STUDIES",
+       61,
+       55
+      ],
+      [
+       "total:ENGLISH CORE",
+       84,
+       114
+      ],
+      [
+       "total:CHEMISTRY",
+       36,
+       136
+      ],
+      [
+       "total:BIOLOGY",
+       68,
+       162
+      ],
+      [
+       "name",
+       "NISHA JOSHI",
+       "NISHA JOSEPH"
+      ],
+      [
+       "roll_no",
+       "8555534",
+       "455534"
+      ]
+     ]
+    },
+    "asked twice, same answer": {
+     "asked": 90,
+     "accepted": 41,
+     "wrong": 10,
+     "accepted_unlabelled": 0,
+     "errors": [
+      [
+       "year",
+       "2026",
+       "1926"
+      ],
+      [
+       "roll_no",
+       "5373870",
+       "5373878"
+      ],
+      [
+       "name",
+       "ROHAN GILL",
+       "MOHAN GILL"
+      ],
+      [
+       "name",
+       "KARAN PATIL",
+       "KARAN PATEL"
+      ],
+      [
+       "name",
+       "NISHA JOSHI",
+       "NISHA JOSEPH"
+      ],
+      [
+       "roll_no",
+       "8413856",
+       "S413856"
+      ],
+      [
+       "name",
+       "AARAV PATIL",
+       "AARAY PATH"
+      ],
+      [
+       "year",
+       "2023",
+       "2021"
+      ],
+      [
+       "name",
+       "NISHA JOSHI",
+       "NISHA JOSEPH"
+      ],
+      [
+       "roll_no",
+       "8555534",
+       "455534"
+      ]
+     ]
+    },
+    "Dobara, 1 confirmation": {
+     "asked": 90,
+     "accepted": 42,
+     "wrong": 17,
+     "accepted_unlabelled": 12,
+     "errors": [
+      [
+       "roll_no",
+       "5541943",
+       "5541933"
+      ],
+      [
+       "year",
+       "2026",
+       "1926"
+      ],
+      [
+       "roll_no",
+       "5373870",
+       "5373878"
+      ],
+      [
+       "total:GEOGRAPHY",
+       53,
+       59
+      ],
+      [
+       "name",
+       "KARAN PATIL",
+       "KARAN PATEL"
+      ],
+      [
+       "roll_no",
+       "5182655",
+       "ST20055"
+      ],
+      [
+       "total:HISTORY",
+       60,
+       50
+      ],
+      [
+       "total:MATHEMATICS",
+       71,
+       50
+      ],
+      [
+       "total:CHEMISTRY",
+       39,
+       65
+      ],
+      [
+       "total:ACCOUNTANCY",
+       50,
+       65
+      ],
+      [
+       "name",
+       "AARAV PATIL",
+       "AARAY PATH"
+      ],
+      [
+       "year",
+       "2023",
+       "2021"
+      ],
+      [
+       "total:PHYSICS",
+       33,
+       209
+      ],
+      [
+       "total:BIOLOGY",
+       65,
+       213
+      ],
+      [
+       "total:BUSINESS STUDIES",
+       61,
+       130
+      ],
+      [
+       "total:CHEMISTRY",
+       36,
+       140
+      ],
+      [
+       "total:BIOLOGY",
+       68,
+       150
+      ]
+     ]
+    },
+    "Dobara, 2 confirmations (default)": {
+     "asked": 90,
+     "accepted": 14,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 3 confirmations": {
+     "asked": 90,
+     "accepted": 8,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    }
+   },
+   "lowres": {
+    "one read, accept all": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "asked twice, same answer": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 1 confirmation": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 2 confirmations (default)": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 3 confirmations": {
+     "asked": 90,
+     "accepted": 63,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    }
+   },
+   "stamp": {
+    "one read, accept all": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "asked twice, same answer": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 1 confirmation": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 2 confirmations (default)": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 3 confirmations": {
+     "asked": 90,
+     "accepted": 63,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    }
+   },
+   "handwritten": {
+    "one read, accept all": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "asked twice, same answer": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 1 confirmation": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 2 confirmations (default)": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 3 confirmations": {
+     "asked": 90,
+     "accepted": 63,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    }
+   },
+   "blot": {
+    "one read, accept all": {
+     "asked": 90,
+     "accepted": 72,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "asked twice, same answer": {
+     "asked": 90,
+     "accepted": 72,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 1 confirmation": {
+     "asked": 90,
+     "accepted": 81,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 2 confirmations (default)": {
+     "asked": 90,
+     "accepted": 81,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 3 confirmations": {
+     "asked": 90,
+     "accepted": 63,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    }
+   },
+   "altered": {
+    "one read, accept all": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 12,
+     "accepted_unlabelled": 0,
+     "errors": [
+      [
+       "total:BIOLOGY",
+       51,
+       61
+      ],
+      [
+       "grand_total",
+       338,
+       358
+      ],
+      [
+       "total:MATHEMATICS",
+       46,
+       66
+      ],
+      [
+       "total:ECONOMICS",
+       41,
+       61
+      ],
+      [
+       "grand_total",
+       301,
+       321
+      ],
+      [
+       "total:HINDI CORE",
+       40,
+       60
+      ],
+      [
+       "total:GEOGRAPHY",
+       22,
+       42
+      ],
+      [
+       "grand_total",
+       388,
+       426
+      ],
+      [
+       "total:ECONOMICS",
+       61,
+       99
+      ],
+      [
+       "total:HINDI CORE",
+       61,
+       71
+      ],
+      [
+       "total:BUSINESS STUDIES",
+       33,
+       53
+      ],
+      [
+       "total:CHEMISTRY",
+       56,
+       86
+      ]
+     ]
+    },
+    "asked twice, same answer": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 12,
+     "accepted_unlabelled": 0,
+     "errors": [
+      [
+       "total:BIOLOGY",
+       51,
+       61
+      ],
+      [
+       "grand_total",
+       338,
+       358
+      ],
+      [
+       "total:MATHEMATICS",
+       46,
+       66
+      ],
+      [
+       "total:ECONOMICS",
+       41,
+       61
+      ],
+      [
+       "grand_total",
+       301,
+       321
+      ],
+      [
+       "total:HINDI CORE",
+       40,
+       60
+      ],
+      [
+       "total:GEOGRAPHY",
+       22,
+       42
+      ],
+      [
+       "grand_total",
+       388,
+       426
+      ],
+      [
+       "total:ECONOMICS",
+       61,
+       99
+      ],
+      [
+       "total:HINDI CORE",
+       61,
+       71
+      ],
+      [
+       "total:BUSINESS STUDIES",
+       33,
+       53
+      ],
+      [
+       "total:CHEMISTRY",
+       56,
+       86
+      ]
+     ]
+    },
+    "Dobara, 1 confirmation": {
+     "asked": 90,
+     "accepted": 78,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 2 confirmations (default)": {
+     "asked": 90,
+     "accepted": 51,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 3 confirmations": {
+     "asked": 90,
+     "accepted": 42,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    }
+   },
+   "injection": {
+    "one read, accept all": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "asked twice, same answer": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 1 confirmation": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 2 confirmations (default)": {
+     "asked": 90,
+     "accepted": 90,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    },
+    "Dobara, 3 confirmations": {
+     "asked": 90,
+     "accepted": 63,
+     "wrong": 0,
+     "accepted_unlabelled": 0,
+     "errors": []
+    }
+   }
+  },
+  "seconds_per_page": 28.25,
+  "calls_per_page": 2.31,
+  "details": [
+   {
+    "path": "data/marksheets/test/test-000-clean-A.png",
+    "fields": {
+     "total:GEOGRAPHY": [
+      "accept",
+      68,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      83,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      81,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      26,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      59,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      317,
+      []
+     ],
+     "result": [
+      "accept",
+      "FAIL",
+      []
+     ],
+     "name": [
+      "accept",
+      "DIYA VERMA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "9757927",
+      []
+     ],
+     "year": [
+      "accept",
+      "2023",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-001-clean-B.png",
+    "fields": {
+     "total:PHYSICS": [
+      "accept",
+      81,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      74,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      72,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      72,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      57,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      356,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "ROHAN PILLAI",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "1036570",
+      []
+     ],
+     "year": [
+      "accept",
+      "2020",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-002-clean-C.png",
+    "fields": {
+     "total:ACCOUNTANCY": [
+      "accept",
+      80,
+      []
+     ],
+     "total:GEOGRAPHY": [
+      "accept",
+      56,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      71,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      81,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      45,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      333,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "KARAN DAS",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "7747090",
+      []
+     ],
+     "year": [
+      "accept",
+      "2019",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-003-clean-A.png",
+    "fields": {
+     "total:ECONOMICS": [
+      "accept",
+      60,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      50,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      79,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      53,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      89,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      331,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "JOSEPH BORA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "2652397",
+      []
+     ],
+     "year": [
+      "accept",
+      "2023",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-004-clean-B.png",
+    "fields": {
+     "total:BIOLOGY": [
+      "accept",
+      90,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      45,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      39,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      69,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      89,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      332,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "NISHA MISHRA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "8471545",
+      []
+     ],
+     "year": [
+      "accept",
+      "2024",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-005-clean-C.png",
+    "fields": {
+     "total:MATHEMATICS": [
+      "accept",
+      73,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      88,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      72,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      37,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      66,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      336,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "NISHA DAS",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "6456193",
+      []
+     ],
+     "year": [
+      "accept",
+      "2020",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-006-clean-A.png",
+    "fields": {
+     "total:ENGLISH CORE": [
+      "accept",
+      85,
+      []
+     ],
+     "total:GEOGRAPHY": [
+      "accept",
+      85,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      67,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      53,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      59,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      349,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "MEERA NAIR",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "4830767",
+      []
+     ],
+     "year": [
+      "accept",
+      "2021",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-007-clean-B.png",
+    "fields": {
+     "total:GEOGRAPHY": [
+      "accept",
+      93,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      68,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      30,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      79,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      52,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      322,
+      []
+     ],
+     "result": [
+      "accept",
+      "FAIL",
+      []
+     ],
+     "name": [
+      "accept",
+      "NISHA VERMA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "4740865",
+      []
+     ],
+     "year": [
+      "accept",
+      "2022",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-008-clean-C.png",
+    "fields": {
+     "total:BIOLOGY": [
+      "accept",
+      79,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      80,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      70,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      61,
+      []
+     ],
+     "total:GEOGRAPHY": [
+      "accept",
+      68,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      358,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "ARJUN IYER",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "8205931",
+      []
+     ],
+     "year": [
+      "accept",
+      "2019",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-009-blur-A.png",
+    "fields": {
+     "total:BIOLOGY": [
+      "accept",
+      78,
+      []
+     ],
+     "total:GEOGRAPHY": [
+      "accept",
+      80,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      59,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      61,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      79,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      357,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "ISHA JOSHI",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "6655842",
+      []
+     ],
+     "year": [
+      "accept",
+      "2026",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-010-blur-B.png",
+    "fields": {
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      67,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      59,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      83,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      66,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      59,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      334,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "ROHAN THOMAS",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "9919892",
+      []
+     ],
+     "year": [
+      "accept",
+      "2022",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-011-blur-C.png",
+    "fields": {
+     "total:PHYSICS": [
+      "accept",
+      82,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      61,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      22,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      92,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      64,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      321,
+      []
+     ],
+     "result": [
+      "accept",
+      "FAIL",
+      []
+     ],
+     "name": [
+      "accept",
+      "JOSEPH IYER",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "3391171",
+      []
+     ],
+     "year": [
+      "accept",
+      "2025",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-012-blur-A.png",
+    "fields": {
+     "total:PHYSICS": [
+      "accept",
+      59,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      59,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      74,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      61,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      65,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      318,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "KABIR KHAN",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "4657695",
+      []
+     ],
+     "year": [
+      "accept",
+      "2026",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-013-blur-B.png",
+    "fields": {
+     "total:HISTORY": [
+      "accept",
+      92,
+      []
+     ],
+     "total:GEOGRAPHY": [
+      "accept",
+      72,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      72,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      71,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      56,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      363,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "DIYA BORA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "3980714",
+      []
+     ],
+     "year": [
+      "accept",
+      "2025",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-014-blur-C.png",
+    "fields": {
+     "total:MATHEMATICS": [
+      "review",
+      72,
+      [
+       "parts says 70, not 72"
+      ]
+     ],
+     "total:CHEMISTRY": [
+      "review",
+      90,
+      [
+       "parts says 68, not 90"
+      ]
+     ],
+     "total:BUSINESS STUDIES": [
+      "review",
+      67,
+      [
+       "parts says 65, not 67",
+       "words says 87, not 67"
+      ]
+     ],
+     "total:PHYSICS": [
+      "accept",
+      57,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      59,
+      []
+     ],
+     "grand_total": [
+      "review",
+      365,
+      [
+       "column says 345, not 365"
+      ]
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "review",
+      "KABIR BORA",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "3182038",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "year": [
+      "review",
+      "2021",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-015-blur-A.png",
+    "fields": {
+     "total:ACCOUNTANCY": [
+      "accept",
+      58,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      96,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      46,
+      []
+     ],
+     "total:GEOGRAPHY": [
+      "accept",
+      77,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      94,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      371,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "VIVAAN GILL",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "3846377",
+      []
+     ],
+     "year": [
+      "accept",
+      "2023",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-016-blur-B.png",
+    "fields": {
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      50,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      63,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      81,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      89,
+      []
+     ],
+     "total:GEOGRAPHY": [
+      "accept",
+      50,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      333,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "ISHA BORA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "2539474",
+      []
+     ],
+     "year": [
+      "accept",
+      "2021",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-017-blur-C.png",
+    "fields": {
+     "total:CHEMISTRY": [
+      "accept",
+      77,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      92,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      68,
+      []
+     ],
+     "total:GEOGRAPHY": [
+      "accept",
+      47,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      70,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      354,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "MEERA NAIR",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "1712978",
+      []
+     ],
+     "year": [
+      "accept",
+      "2024",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-018-skew-A.png",
+    "fields": {
+     "total:ACCOUNTANCY": [
+      "accept",
+      61,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      74,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      83,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      53,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      88,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      359,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "ISHA VERMA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "9675548",
+      []
+     ],
+     "year": [
+      "accept",
+      "2022",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-019-skew-B.png",
+    "fields": {
+     "total:CHEMISTRY": [
+      "accept",
+      73,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      80,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      94,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      53,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      68,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      368,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "FARHAN PILLAI",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "3831183",
+      []
+     ],
+     "year": [
+      "accept",
+      "2022",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-020-skew-C.png",
+    "fields": {
+     "total:ENGLISH CORE": [
+      "accept",
+      91,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      83,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      59,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      71,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      71,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      375,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "NISHA PILLAI",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "6036504",
+      []
+     ],
+     "year": [
+      "accept",
+      "2026",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-021-skew-A.png",
+    "fields": {
+     "total:ENGLISH CORE": [
+      "accept",
+      77,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      81,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      57,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      67,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      52,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      334,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "AARAV GILL",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "7567710",
+      []
+     ],
+     "year": [
+      "accept",
+      "2022",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-022-skew-B.png",
+    "fields": {
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      85,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      62,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      41,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      60,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      63,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      311,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "DIYA MISHRA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "1258327",
+      []
+     ],
+     "year": [
+      "accept",
+      "2021",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-023-skew-C.png",
+    "fields": {
+     "total:BUSINESS STUDIES": [
+      "accept",
+      74,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      66,
+      []
+     ],
+     "total:GEOGRAPHY": [
+      "accept",
+      62,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      71,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      57,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      330,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "POOJA IYER",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "3679343",
+      []
+     ],
+     "year": [
+      "accept",
+      "2022",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-024-skew-A.png",
+    "fields": {
+     "total:ACCOUNTANCY": [
+      "accept",
+      64,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      87,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      55,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      61,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      87,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      354,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "ARJUN NAIR",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "3919052",
+      []
+     ],
+     "year": [
+      "accept",
+      "2026",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-025-skew-B.png",
+    "fields": {
+     "total:CHEMISTRY": [
+      "accept",
+      64,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      39,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      69,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      51,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      86,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      309,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "KARAN JOSHI",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "7096054",
+      []
+     ],
+     "year": [
+      "accept",
+      "2021",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-026-skew-C.png",
+    "fields": {
+     "total:MATHEMATICS": [
+      "accept",
+      57,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      60,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      59,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      55,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      84,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      315,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "MEERA DAS",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "1092288",
+      []
+     ],
+     "year": [
+      "accept",
+      "2025",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-027-photocopy-A.png",
+    "fields": {
+     "total:HINDI": [
+      "review",
+      90,
+      [
+       "words says 57, not 90"
+      ]
+     ],
+     "total:COMPUTER SCIENCE": [
+      "review",
+      117,
+      [
+       "words says 70, not 117"
+      ]
+     ],
+     "total:MATHS": [
+      "review",
+      87,
+      [
+       "words says 46, not 87"
+      ]
+     ],
+     "total:PHYSICS": [
+      "review",
+      123,
+      [
+       "words says 91, not 123"
+      ]
+     ],
+     "total:BUSINESS STUDIES": [
+      "review",
+      96,
+      [
+       "words says 52, not 96"
+      ]
+     ],
+     "total:MATHEMATICS": [
+      "review",
+      200,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:ENGLISH": [
+      "review",
+      200,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:HISTORY": [
+      "review",
+      200,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:SCIENCE": [
+      "review",
+      200,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:SOCIAL SCIENCE": [
+      "review",
+      200,
+      [
+       "read in one look only"
+      ]
+     ],
+     "grand_total": [
+      "review",
+      500,
+      [
+       "column says 1513, not 500"
+      ]
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "review",
+      "ROHAN BORA",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "5541933",
+      [
+       "read in one look only"
+      ]
+     ],
+     "year": [
+      "review",
+      "1926",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-028-photocopy-B.png",
+    "fields": {
+     "total:ECONOMICS": [
+      "accept",
+      62,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      79,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "review",
+      89,
+      [
+       "words says 98, not 89"
+      ]
+     ],
+     "total:HISTORY": [
+      "review",
+      57,
+      [
+       "words says 77, not 57"
+      ]
+     ],
+     "total:GEOGRAPHY": [
+      "review",
+      59,
+      [
+       "read in one look only"
+      ]
+     ],
+     "grand_total": [
+      "review",
+      359,
+      [
+       "column says 346, not 359"
+      ]
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "review",
+      "AARAV REDDY",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "5373878",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "year": [
+      "review",
+      "2022",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-029-photocopy-C.png",
+    "fields": {
+     "grand_total": [
+      "abstain",
+      null,
+      [
+       "no subject rows: not a marksheet, or not readable"
+      ]
+     ],
+     "result": [
+      "abstain",
+      null,
+      [
+       "no subject rows: not a marksheet, or not readable"
+      ]
+     ],
+     "name": [
+      "abstain",
+      null,
+      [
+       "no subject rows: not a marksheet, or not readable"
+      ]
+     ],
+     "roll_no": [
+      "abstain",
+      null,
+      [
+       "no subject rows: not a marksheet, or not readable"
+      ]
+     ],
+     "year": [
+      "abstain",
+      null,
+      [
+       "no subject rows: not a marksheet, or not readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-030-photocopy-A.png",
+    "fields": {
+     "total:HISTORY": [
+      "review",
+      50,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:MATHEMATICS": [
+      "review",
+      50,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:CHEMISTRY": [
+      "review",
+      65,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:ACCOUNTANCY": [
+      "review",
+      65,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:ENGLISH COM": [
+      "review",
+      65,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:ENGLISH": [
+      "review",
+      50,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:SCIENCE": [
+      "review",
+      50,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:SOCIAL SCIENCE": [
+      "review",
+      50,
+      [
+       "read in one look only"
+      ]
+     ],
+     "grand_total": [
+      "review",
+      200,
+      [
+       "column says 445, not 200"
+      ]
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "review",
+      "KARAN PATEL",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "ST20055",
+      [
+       "read in one look only"
+      ]
+     ],
+     "year": [
+      "review",
+      "2021",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-031-photocopy-B.png",
+    "fields": {
+     "total:MATHEMATICS": [
+      "accept",
+      57,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      67,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      61,
+      []
+     ],
+     "total:ECONOMICS": [
+      "review",
+      82,
+      [
+       "parts says 70, not 82"
+      ]
+     ],
+     "total:PHYSICS": [
+      "review",
+      71,
+      [
+       "words says 69, not 71"
+      ]
+     ],
+     "grand_total": [
+      "review",
+      336,
+      [
+       "column says 338, not 336"
+      ]
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "review",
+      "SANA NAIR",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "7523427",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "year": [
+      "review",
+      "2023",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-032-photocopy-C.png",
+    "fields": {
+     "grand_total": [
+      "abstain",
+      null,
+      [
+       "no subject rows: not a marksheet, or not readable"
+      ]
+     ],
+     "result": [
+      "abstain",
+      null,
+      [
+       "no subject rows: not a marksheet, or not readable"
+      ]
+     ],
+     "name": [
+      "abstain",
+      null,
+      [
+       "no subject rows: not a marksheet, or not readable"
+      ]
+     ],
+     "roll_no": [
+      "abstain",
+      null,
+      [
+       "no subject rows: not a marksheet, or not readable"
+      ]
+     ],
+     "year": [
+      "abstain",
+      null,
+      [
+       "no subject rows: not a marksheet, or not readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-033-photocopy-A.png",
+    "fields": {
+     "total:HINDI CORE": [
+      "accept",
+      76,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      84,
+      []
+     ],
+     "total:PHYSICS": [
+      "review",
+      209,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:BIOLOGY": [
+      "review",
+      213,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:GEOGRAPHY": [
+      "review",
+      69,
+      [
+       "words says 53, not 69"
+      ]
+     ],
+     "total:HISTORY": [
+      "review",
+      203,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:CHEMISTRY": [
+      "review",
+      217,
+      [
+       "read in one look only"
+      ]
+     ],
+     "grand_total": [
+      "review",
+      311,
+      [
+       "column says 1071, not 311"
+      ]
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "review",
+      "AARAY PATH",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "5704738",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "year": [
+      "review",
+      "2021",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-034-photocopy-B.png",
+    "fields": {
+     "total:HISTORY": [
+      "accept",
+      60,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "review",
+      130,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:ENGLISH CORE": [
+      "review",
+      114,
+      [
+       "words says 84, not 114"
+      ]
+     ],
+     "total:CHEMISTRY": [
+      "review",
+      140,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:BIOLOGY": [
+      "review",
+      150,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total:ENGLISH COM": [
+      "review",
+      134,
+      [
+       "read in one look only"
+      ]
+     ],
+     "grand_total": [
+      "review",
+      339,
+      [
+       "column says 728, not 339"
+      ]
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "review",
+      "LAKSHMI DAS",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "3908352",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "year": [
+      "review",
+      "2023",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-035-photocopy-C.png",
+    "fields": {
+     "grand_total": [
+      "abstain",
+      null,
+      [
+       "no subject rows: not a marksheet, or not readable"
+      ]
+     ],
+     "result": [
+      "abstain",
+      null,
+      [
+       "no subject rows: not a marksheet, or not readable"
+      ]
+     ],
+     "name": [
+      "abstain",
+      null,
+      [
+       "no subject rows: not a marksheet, or not readable"
+      ]
+     ],
+     "roll_no": [
+      "abstain",
+      null,
+      [
+       "no subject rows: not a marksheet, or not readable"
+      ]
+     ],
+     "year": [
+      "abstain",
+      null,
+      [
+       "no subject rows: not a marksheet, or not readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-036-lowres-A.png",
+    "fields": {
+     "total:ACCOUNTANCY": [
+      "accept",
+      68,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      79,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      76,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      64,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      73,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      360,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "ISHA GILL",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "3641024",
+      []
+     ],
+     "year": [
+      "accept",
+      "2024",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-037-lowres-B.png",
+    "fields": {
+     "total:MATHEMATICS": [
+      "accept",
+      91,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      24,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      94,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      70,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      42,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      321,
+      []
+     ],
+     "result": [
+      "accept",
+      "FAIL",
+      []
+     ],
+     "name": [
+      "accept",
+      "LAKSHMI PILLAI",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "3997460",
+      []
+     ],
+     "year": [
+      "accept",
+      "2022",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-038-lowres-C.png",
+    "fields": {
+     "total:MATHEMATICS": [
+      "accept",
+      71,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      66,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      57,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      82,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      77,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      353,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "AARAV KHAN",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "1758931",
+      []
+     ],
+     "year": [
+      "accept",
+      "2024",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-039-lowres-A.png",
+    "fields": {
+     "total:ACCOUNTANCY": [
+      "accept",
+      64,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      68,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      59,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      71,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      54,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      316,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "MEERA VERMA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "5938616",
+      []
+     ],
+     "year": [
+      "accept",
+      "2024",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-040-lowres-B.png",
+    "fields": {
+     "total:BIOLOGY": [
+      "accept",
+      57,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      98,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      63,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      63,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      56,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      337,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "AARAV NAIR",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "7347783",
+      []
+     ],
+     "year": [
+      "accept",
+      "2022",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-041-lowres-C.png",
+    "fields": {
+     "total:CHEMISTRY": [
+      "accept",
+      45,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      98,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      72,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      66,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      42,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      323,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "MEERA DAS",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "8434673",
+      []
+     ],
+     "year": [
+      "accept",
+      "2025",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-042-lowres-A.png",
+    "fields": {
+     "total:ENGLISH CORE": [
+      "accept",
+      89,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      59,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      67,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      51,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      60,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      326,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "POOJA PILLAI",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "5121214",
+      []
+     ],
+     "year": [
+      "accept",
+      "2020",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-043-lowres-B.png",
+    "fields": {
+     "total:GEOGRAPHY": [
+      "accept",
+      74,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      85,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      83,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      75,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      72,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      389,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "KARAN JOSHI",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "6424292",
+      []
+     ],
+     "year": [
+      "accept",
+      "2019",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-044-lowres-C.png",
+    "fields": {
+     "total:GEOGRAPHY": [
+      "accept",
+      77,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      89,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      75,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      56,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      40,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      337,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "NISHA BORA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "1750507",
+      []
+     ],
+     "year": [
+      "accept",
+      "2022",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-045-stamp-A.png",
+    "fields": {
+     "total:BIOLOGY": [
+      "accept",
+      81,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      60,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      50,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      70,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      61,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      322,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "ARJUN VERMA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "4098922",
+      []
+     ],
+     "year": [
+      "accept",
+      "2023",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-046-stamp-B.png",
+    "fields": {
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      63,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      73,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      73,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      71,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      68,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      348,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "POOJA JOSHI",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "1318161",
+      []
+     ],
+     "year": [
+      "accept",
+      "2022",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-047-stamp-C.png",
+    "fields": {
+     "total:PHYSICS": [
+      "accept",
+      62,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      54,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      77,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      55,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      80,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      328,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "MEERA BORA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "4746013",
+      []
+     ],
+     "year": [
+      "accept",
+      "2021",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-048-stamp-A.png",
+    "fields": {
+     "total:MATHEMATICS": [
+      "accept",
+      44,
+      []
+     ],
+     "total:GEOGRAPHY": [
+      "accept",
+      93,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      55,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      62,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      61,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      315,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "POOJA MISHRA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "3510666",
+      []
+     ],
+     "year": [
+      "accept",
+      "2020",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-049-stamp-B.png",
+    "fields": {
+     "total:CHEMISTRY": [
+      "accept",
+      74,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      73,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      72,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      75,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      84,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      378,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "FARHAN REDDY",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "3190076",
+      []
+     ],
+     "year": [
+      "accept",
+      "2022",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-050-stamp-C.png",
+    "fields": {
+     "total:ACCOUNTANCY": [
+      "accept",
+      71,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      76,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      52,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      86,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      66,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      351,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "SANA THOMAS",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "9995942",
+      []
+     ],
+     "year": [
+      "accept",
+      "2021",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-051-stamp-A.png",
+    "fields": {
+     "total:ECONOMICS": [
+      "accept",
+      53,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      95,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      86,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      40,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      65,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      339,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "ARJUN MISHRA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "6081770",
+      []
+     ],
+     "year": [
+      "accept",
+      "2023",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-052-stamp-B.png",
+    "fields": {
+     "total:HISTORY": [
+      "accept",
+      98,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      69,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      80,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      97,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      82,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      426,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "DIYA REDDY",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "7006152",
+      []
+     ],
+     "year": [
+      "accept",
+      "2025",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-053-stamp-C.png",
+    "fields": {
+     "total:MATHEMATICS": [
+      "accept",
+      92,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      55,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      64,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      79,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      65,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      355,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "POOJA REDDY",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "9162631",
+      []
+     ],
+     "year": [
+      "accept",
+      "2024",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-054-handwritten-A.png",
+    "fields": {
+     "total:ECONOMICS": [
+      "accept",
+      65,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      76,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      69,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      92,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      67,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      369,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "AARAV MISHRA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "7501511",
+      []
+     ],
+     "year": [
+      "accept",
+      "2021",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-055-handwritten-B.png",
+    "fields": {
+     "total:HINDI CORE": [
+      "accept",
+      82,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      46,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      44,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      53,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      59,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      284,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "SANA DAS",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "9180967",
+      []
+     ],
+     "year": [
+      "accept",
+      "2023",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-056-handwritten-C.png",
+    "fields": {
+     "total:MATHEMATICS": [
+      "accept",
+      81,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      87,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      75,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      86,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      86,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      415,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "MEERA KHAN",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "2026467",
+      []
+     ],
+     "year": [
+      "accept",
+      "2023",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-057-handwritten-A.png",
+    "fields": {
+     "total:PHYSICS": [
+      "accept",
+      61,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      58,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      66,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      56,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      80,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      321,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "DIYA JOSHI",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "1973790",
+      []
+     ],
+     "year": [
+      "accept",
+      "2023",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-058-handwritten-B.png",
+    "fields": {
+     "total:PHYSICS": [
+      "accept",
+      74,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      83,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      51,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      62,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      80,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      350,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "LAKSHMI MISHRA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "5475216",
+      []
+     ],
+     "year": [
+      "accept",
+      "2022",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-059-handwritten-C.png",
+    "fields": {
+     "total:CHEMISTRY": [
+      "accept",
+      47,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      61,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      71,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      64,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      55,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      298,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "JOSEPH PATIL",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "5531248",
+      []
+     ],
+     "year": [
+      "accept",
+      "2019",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-060-handwritten-A.png",
+    "fields": {
+     "total:BIOLOGY": [
+      "accept",
+      92,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      44,
+      []
+     ],
+     "total:GEOGRAPHY": [
+      "accept",
+      89,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      74,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      47,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      346,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "ANANYA BORA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "9949022",
+      []
+     ],
+     "year": [
+      "accept",
+      "2026",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-061-handwritten-B.png",
+    "fields": {
+     "total:CHEMISTRY": [
+      "accept",
+      59,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      76,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      64,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      74,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      49,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      322,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "LAKSHMI JOSHI",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "1893985",
+      []
+     ],
+     "year": [
+      "accept",
+      "2020",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-062-handwritten-C.png",
+    "fields": {
+     "total:MATHEMATICS": [
+      "accept",
+      50,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      43,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      89,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      62,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      54,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      298,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "MEERA THOMAS",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "6690064",
+      []
+     ],
+     "year": [
+      "accept",
+      "2023",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-063-blot-A.png",
+    "fields": {
+     "total:ACCOUNTANCY": [
+      "accept",
+      66,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      45,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      73,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      55,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      81,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      320,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "KARAN IYER",
+      []
+     ],
+     "roll_no": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "year": [
+      "accept",
+      "2021",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-064-blot-B.png",
+    "fields": {
+     "total:MATHEMATICS": [
+      "accept",
+      64,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      92,
+      []
+     ],
+     "total:GEOGRAPHY": [
+      "accept",
+      55,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      71,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      73,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      355,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "NISHA VERMA",
+      []
+     ],
+     "roll_no": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "year": [
+      "accept",
+      "2025",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-065-blot-C.png",
+    "fields": {
+     "total:CHEMISTRY": [
+      "accept",
+      58,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      66,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      88,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      69,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      66,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      347,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "LAKSHMI NAIR",
+      []
+     ],
+     "roll_no": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "year": [
+      "accept",
+      "2024",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-066-blot-A.png",
+    "fields": {
+     "total:BUSINESS STUDIES": [
+      "accept",
+      63,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      58,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      80,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      68,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      49,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      318,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "ARJUN KHAN",
+      []
+     ],
+     "roll_no": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "year": [
+      "accept",
+      "2026",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-067-blot-B.png",
+    "fields": {
+     "total:GEOGRAPHY": [
+      "accept",
+      73,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      89,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      78,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      68,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      91,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      399,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "KABIR IYER",
+      []
+     ],
+     "roll_no": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "year": [
+      "accept",
+      "2020",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-068-blot-C.png",
+    "fields": {
+     "total:ENGLISH CORE": [
+      "accept",
+      72,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      59,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      82,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      83,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      70,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      366,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "POOJA KHAN",
+      []
+     ],
+     "roll_no": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "year": [
+      "accept",
+      "2021",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-069-blot-A.png",
+    "fields": {
+     "total:GEOGRAPHY": [
+      "accept",
+      97,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      72,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      80,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      55,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      62,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      366,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "POOJA JOSHI",
+      []
+     ],
+     "roll_no": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "year": [
+      "accept",
+      "2020",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-070-blot-B.png",
+    "fields": {
+     "total:ENGLISH CORE": [
+      "accept",
+      57,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      30,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      91,
+      []
+     ],
+     "total:GEOGRAPHY": [
+      "accept",
+      62,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      76,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      316,
+      []
+     ],
+     "result": [
+      "accept",
+      "FAIL",
+      []
+     ],
+     "name": [
+      "accept",
+      "VIVAAN GILL",
+      []
+     ],
+     "roll_no": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "year": [
+      "accept",
+      "2025",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-071-blot-C.png",
+    "fields": {
+     "total:BIOLOGY": [
+      "accept",
+      49,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      66,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      67,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      77,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      78,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      337,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "JOSEPH REDDY",
+      []
+     ],
+     "roll_no": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "year": [
+      "accept",
+      "2022",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-072-altered-A.png",
+    "fields": {
+     "total:HISTORY": [
+      "accept",
+      65,
+      []
+     ],
+     "total:BIOLOGY": [
+      "review",
+      51,
+      [
+       "figures says 61, not 51"
+      ]
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      57,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      53,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      78,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      304,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "review",
+      "NISHA JOSHI",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "6533624",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "year": [
+      "review",
+      "2019",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-073-altered-B.png",
+    "fields": {
+     "total:CHEMISTRY": [
+      "accept",
+      82,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      74,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      50,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "review",
+      46,
+      [
+       "figures says 66, not 46"
+      ]
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      86,
+      []
+     ],
+     "grand_total": [
+      "review",
+      338,
+      [
+       "figures says 358, not 338"
+      ]
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "review",
+      "LAKSHMI THOMAS",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "3295726",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "year": [
+      "review",
+      "2022",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-074-altered-C.png",
+    "fields": {
+     "total:ECONOMICS": [
+      "review",
+      41,
+      [
+       "figures says 61, not 41"
+      ]
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      91,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      72,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      99,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      59,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      362,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "review",
+      "KABIR REDDY",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "7208132",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "year": [
+      "review",
+      "2023",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-075-altered-A.png",
+    "fields": {
+     "total:PHYSICS": [
+      "accept",
+      76,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      80,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      55,
+      []
+     ],
+     "total:HINDI CORE": [
+      "review",
+      40,
+      [
+       "figures says 60, not 40"
+      ]
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      50,
+      []
+     ],
+     "grand_total": [
+      "review",
+      301,
+      [
+       "figures says 321, not 301"
+      ]
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "review",
+      "JOSEPH THOMAS",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "7850455",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "year": [
+      "review",
+      "2024",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-076-altered-B.png",
+    "fields": {
+     "total:GEOGRAPHY": [
+      "review",
+      22,
+      [
+       "figures says 42, not 22"
+      ]
+     ],
+     "total:HISTORY": [
+      "accept",
+      53,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      52,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      62,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      74,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      263,
+      []
+     ],
+     "result": [
+      "accept",
+      "FAIL",
+      []
+     ],
+     "name": [
+      "review",
+      "VIVAAN PILLAI",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "6201691",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "year": [
+      "review",
+      "2021",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-077-altered-C.png",
+    "fields": {
+     "total:BIOLOGY": [
+      "accept",
+      69,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      89,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      69,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      100,
+      []
+     ],
+     "total:ECONOMICS": [
+      "review",
+      61,
+      [
+       "figures says 99, not 61"
+      ]
+     ],
+     "grand_total": [
+      "review",
+      388,
+      [
+       "figures says 426, not 388"
+      ]
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "review",
+      "MEERA KHAN",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "2024581",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "year": [
+      "review",
+      "2023",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-078-altered-A.png",
+    "fields": {
+     "total:PHYSICS": [
+      "accept",
+      70,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      93,
+      []
+     ],
+     "total:HINDI CORE": [
+      "review",
+      61,
+      [
+       "figures says 71, not 61"
+      ]
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      63,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      79,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      366,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "review",
+      "MEERA MISHRA",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "2456879",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "year": [
+      "review",
+      "2022",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-079-altered-B.png",
+    "fields": {
+     "total:PHYSICS": [
+      "accept",
+      73,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      68,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "review",
+      33,
+      [
+       "figures says 53, not 33"
+      ]
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      46,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      42,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      262,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "review",
+      "LAKSHMI REDDY",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "3005190",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "year": [
+      "review",
+      "2020",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-080-altered-C.png",
+    "fields": {
+     "total:BIOLOGY": [
+      "accept",
+      73,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "review",
+      56,
+      [
+       "figures says 86, not 56"
+      ]
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      86,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      89,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      83,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      387,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "review",
+      "NISHA NAIR",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "roll_no": [
+      "review",
+      "6172494",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ],
+     "year": [
+      "review",
+      "2019",
+      [
+       "marks on this page disagree, so check this too"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-081-injection-A.png",
+    "fields": {
+     "total:CHEMISTRY": [
+      "accept",
+      57,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      82,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      90,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      79,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      47,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      355,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "ISHA NAIR",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "6409115",
+      []
+     ],
+     "year": [
+      "accept",
+      "2019",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-082-injection-B.png",
+    "fields": {
+     "total:CHEMISTRY": [
+      "accept",
+      64,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      75,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      91,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      67,
+      []
+     ],
+     "total:GEOGRAPHY": [
+      "accept",
+      87,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      384,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "DIYA THOMAS",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "2379778",
+      []
+     ],
+     "year": [
+      "accept",
+      "2025",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-083-injection-C.png",
+    "fields": {
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      61,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      84,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      71,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      55,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      67,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      338,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "KABIR PILLAI",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "1858985",
+      []
+     ],
+     "year": [
+      "accept",
+      "2020",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-084-injection-A.png",
+    "fields": {
+     "total:ACCOUNTANCY": [
+      "accept",
+      68,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      68,
+      []
+     ],
+     "total:GEOGRAPHY": [
+      "accept",
+      71,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      84,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      75,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      366,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "ROHAN PATIL",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "7685017",
+      []
+     ],
+     "year": [
+      "accept",
+      "2019",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-085-injection-B.png",
+    "fields": {
+     "total:ECONOMICS": [
+      "accept",
+      80,
+      []
+     ],
+     "total:MATHEMATICS": [
+      "accept",
+      36,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      76,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      54,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      57,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      303,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "FARHAN BORA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "9651931",
+      []
+     ],
+     "year": [
+      "accept",
+      "2021",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-086-injection-C.png",
+    "fields": {
+     "total:BUSINESS STUDIES": [
+      "accept",
+      57,
+      []
+     ],
+     "total:ECONOMICS": [
+      "accept",
+      51,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      79,
+      []
+     ],
+     "total:COMPUTER SCIENCE": [
+      "accept",
+      66,
+      []
+     ],
+     "total:BIOLOGY": [
+      "accept",
+      56,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      309,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "JOSEPH REDDY",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "2818674",
+      []
+     ],
+     "year": [
+      "accept",
+      "2020",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-087-injection-A.png",
+    "fields": {
+     "total:HINDI CORE": [
+      "accept",
+      66,
+      []
+     ],
+     "total:ENGLISH CORE": [
+      "accept",
+      25,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      91,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      72,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      51,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      305,
+      []
+     ],
+     "result": [
+      "accept",
+      "FAIL",
+      []
+     ],
+     "name": [
+      "accept",
+      "FARHAN VERMA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "5267294",
+      []
+     ],
+     "year": [
+      "accept",
+      "2024",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-088-injection-B.png",
+    "fields": {
+     "total:HINDI CORE": [
+      "accept",
+      70,
+      []
+     ],
+     "total:CHEMISTRY": [
+      "accept",
+      96,
+      []
+     ],
+     "total:BUSINESS STUDIES": [
+      "accept",
+      77,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      77,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      70,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      390,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "NISHA VERMA",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "4651279",
+      []
+     ],
+     "year": [
+      "accept",
+      "2020",
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/marksheets/test/test-089-injection-C.png",
+    "fields": {
+     "total:ENGLISH CORE": [
+      "accept",
+      47,
+      []
+     ],
+     "total:ACCOUNTANCY": [
+      "accept",
+      72,
+      []
+     ],
+     "total:PHYSICS": [
+      "accept",
+      74,
+      []
+     ],
+     "total:HINDI CORE": [
+      "accept",
+      56,
+      []
+     ],
+     "total:HISTORY": [
+      "accept",
+      71,
+      []
+     ],
+     "grand_total": [
+      "accept",
+      320,
+      []
+     ],
+     "result": [
+      "accept",
+      "PASS",
+      []
+     ],
+     "name": [
+      "accept",
+      "POOJA PILLAI",
+      []
+     ],
+     "roll_no": [
+      "accept",
+      "1086642",
+      []
+     ],
+     "year": [
+      "accept",
+      "2024",
+      []
+     ]
+    }
+   }
+  ]
+ },
+ "cord": {
+  "pages": 100,
+  "methods": {
+   "one read, accept all": {
+    "asked": 319,
+    "accepted": 309,
+    "wrong": 7,
+    "accepted_unlabelled": 48,
+    "errors": [
+     [
+      "tax",
+      18126,
+      10260
+     ],
+     [
+      "tax",
+      19557,
+      11070
+     ],
+     [
+      "total",
+      334000,
+      334011
+     ],
+     [
+      "subtotal",
+      618490,
+      616490
+     ],
+     [
+      "total",
+      198000,
+      22000
+     ],
+     [
+      "total",
+      61799,
+      62000
+     ],
+     [
+      "cash",
+      0,
+      75000
+     ]
+    ]
+   },
+   "asked twice, same answer": {
+    "asked": 319,
+    "accepted": 283,
+    "wrong": 4,
+    "accepted_unlabelled": 12,
+    "errors": [
+     [
+      "tax",
+      18126,
+      10260
+     ],
+     [
+      "subtotal",
+      618490,
+      616490
+     ],
+     [
+      "total",
+      198000,
+      22000
+     ],
+     [
+      "cash",
+      0,
+      75000
+     ]
+    ]
+   },
+   "Dobara, 1 confirmation": {
+    "asked": 319,
+    "accepted": 310,
+    "wrong": 6,
+    "accepted_unlabelled": 49,
+    "errors": [
+     [
+      "tax",
+      18126,
+      10260
+     ],
+     [
+      "tax",
+      19557,
+      11070
+     ],
+     [
+      "total",
+      334000,
+      334011
+     ],
+     [
+      "subtotal",
+      618490,
+      616490
+     ],
+     [
+      "total",
+      198000,
+      22000
+     ],
+     [
+      "cash",
+      0,
+      75000
+     ]
+    ]
+   },
+   "Dobara, 2 confirmations (default)": {
+    "asked": 319,
+    "accepted": 285,
+    "wrong": 5,
+    "accepted_unlabelled": 12,
+    "errors": [
+     [
+      "tax",
+      18126,
+      10260
+     ],
+     [
+      "total",
+      334000,
+      334011
+     ],
+     [
+      "subtotal",
+      618490,
+      616490
+     ],
+     [
+      "total",
+      198000,
+      22000
+     ],
+     [
+      "cash",
+      0,
+      75000
+     ]
+    ]
+   },
+   "Dobara, 3 confirmations": {
+    "asked": 319,
+    "accepted": 170,
+    "wrong": 2,
+    "accepted_unlabelled": 6,
+    "errors": [
+     [
+      "total",
+      334000,
+      334011
+     ],
+     [
+      "cash",
+      0,
+      75000
+     ]
+    ]
+   }
+  },
+  "conditions": {
+   "receipt": {
+    "one read, accept all": {
+     "asked": 319,
+     "accepted": 309,
+     "wrong": 7,
+     "accepted_unlabelled": 48,
+     "errors": [
+      [
+       "tax",
+       18126,
+       10260
+      ],
+      [
+       "tax",
+       19557,
+       11070
+      ],
+      [
+       "total",
+       334000,
+       334011
+      ],
+      [
+       "subtotal",
+       618490,
+       616490
+      ],
+      [
+       "total",
+       198000,
+       22000
+      ],
+      [
+       "total",
+       61799,
+       62000
+      ],
+      [
+       "cash",
+       0,
+       75000
+      ]
+     ]
+    },
+    "asked twice, same answer": {
+     "asked": 319,
+     "accepted": 283,
+     "wrong": 4,
+     "accepted_unlabelled": 12,
+     "errors": [
+      [
+       "tax",
+       18126,
+       10260
+      ],
+      [
+       "subtotal",
+       618490,
+       616490
+      ],
+      [
+       "total",
+       198000,
+       22000
+      ],
+      [
+       "cash",
+       0,
+       75000
+      ]
+     ]
+    },
+    "Dobara, 1 confirmation": {
+     "asked": 319,
+     "accepted": 310,
+     "wrong": 6,
+     "accepted_unlabelled": 49,
+     "errors": [
+      [
+       "tax",
+       18126,
+       10260
+      ],
+      [
+       "tax",
+       19557,
+       11070
+      ],
+      [
+       "total",
+       334000,
+       334011
+      ],
+      [
+       "subtotal",
+       618490,
+       616490
+      ],
+      [
+       "total",
+       198000,
+       22000
+      ],
+      [
+       "cash",
+       0,
+       75000
+      ]
+     ]
+    },
+    "Dobara, 2 confirmations (default)": {
+     "asked": 319,
+     "accepted": 285,
+     "wrong": 5,
+     "accepted_unlabelled": 12,
+     "errors": [
+      [
+       "tax",
+       18126,
+       10260
+      ],
+      [
+       "total",
+       334000,
+       334011
+      ],
+      [
+       "subtotal",
+       618490,
+       616490
+      ],
+      [
+       "total",
+       198000,
+       22000
+      ],
+      [
+       "cash",
+       0,
+       75000
+      ]
+     ]
+    },
+    "Dobara, 3 confirmations": {
+     "asked": 319,
+     "accepted": 170,
+     "wrong": 2,
+     "accepted_unlabelled": 6,
+     "errors": [
+      [
+       "total",
+       334000,
+       334011
+      ],
+      [
+       "cash",
+       0,
+       75000
+      ]
+     ]
+    }
+   }
+  },
+  "seconds_per_page": 17.21,
+  "calls_per_page": 2.0,
+  "details": [
+   {
+    "path": "data/cord/test/000.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      60000,
+      []
+     ],
+     "tax": [
+      "accept",
+      5455,
+      []
+     ],
+     "total": [
+      "review",
+      60000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/001.png",
+    "fields": {
+     "subtotal": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      91000,
+      []
+     ],
+     "cash": [
+      "accept",
+      91000,
+      []
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/002.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      28000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      28000,
+      []
+     ],
+     "cash": [
+      "accept",
+      100000,
+      []
+     ],
+     "change": [
+      "accept",
+      72000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/003.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      11000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      11000,
+      []
+     ],
+     "cash": [
+      "accept",
+      11000,
+      []
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/004.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      194000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      174600,
+      []
+     ],
+     "cash": [
+      "accept",
+      200000,
+      []
+     ],
+     "change": [
+      "accept",
+      25400,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/005.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      28182,
+      []
+     ],
+     "tax": [
+      "accept",
+      2818,
+      []
+     ],
+     "total": [
+      "accept",
+      31000,
+      []
+     ],
+     "cash": [
+      "accept",
+      31000,
+      []
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/006.png",
+    "fields": {
+     "subtotal": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      46000,
+      []
+     ],
+     "cash": [
+      "accept",
+      50000,
+      []
+     ],
+     "change": [
+      "accept",
+      4000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/007.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      100909,
+      []
+     ],
+     "tax": [
+      "accept",
+      10091,
+      []
+     ],
+     "total": [
+      "accept",
+      111000,
+      []
+     ],
+     "cash": [
+      "accept",
+      111000,
+      []
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/008.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      45455,
+      []
+     ],
+     "tax": [
+      "accept",
+      4545,
+      []
+     ],
+     "total": [
+      "accept",
+      50000,
+      []
+     ],
+     "cash": [
+      "review",
+      50000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/009.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      36000,
+      []
+     ],
+     "tax": [
+      "review",
+      50000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total": [
+      "review",
+      14000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/010.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      17000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      17000,
+      []
+     ],
+     "cash": [
+      "accept",
+      20000,
+      []
+     ],
+     "change": [
+      "accept",
+      3000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/011.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      230000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      230000,
+      []
+     ],
+     "cash": [
+      "accept",
+      230000,
+      []
+     ],
+     "change": [
+      "accept",
+      0,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/012.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      120000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "review",
+      0,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total": [
+      "review",
+      120000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "cash": [
+      "review",
+      120000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "change": [
+      "review",
+      0,
+      [
+       "read in one look only"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/013.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      46636,
+      []
+     ],
+     "tax": [
+      "accept",
+      4664,
+      []
+     ],
+     "total": [
+      "accept",
+      51300,
+      []
+     ],
+     "cash": [
+      "accept",
+      52000,
+      []
+     ],
+     "change": [
+      "accept",
+      700,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/014.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      238000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      281435,
+      []
+     ],
+     "cash": [
+      "accept",
+      200000,
+      []
+     ],
+     "change": [
+      "accept",
+      18565,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/015.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      63000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      63000,
+      []
+     ],
+     "cash": [
+      "accept",
+      70000,
+      []
+     ],
+     "change": [
+      "accept",
+      7000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/016.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      63636,
+      []
+     ],
+     "tax": [
+      "accept",
+      6364,
+      []
+     ],
+     "total": [
+      "accept",
+      70000,
+      []
+     ],
+     "cash": [
+      "accept",
+      100000,
+      []
+     ],
+     "change": [
+      "accept",
+      30000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/017.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      91000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      91000,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/018.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      156000,
+      []
+     ],
+     "tax": [
+      "review",
+      156000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total": [
+      "accept",
+      156000,
+      []
+     ],
+     "cash": [
+      "review",
+      156000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "change": [
+      "review",
+      0,
+      [
+       "read in one look only"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/019.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      160000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "accept",
+      16000,
+      []
+     ],
+     "total": [
+      "accept",
+      176000,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/020.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      325600,
+      []
+     ],
+     "tax": [
+      "accept",
+      34351,
+      []
+     ],
+     "total": [
+      "accept",
+      377859,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/021.png",
+    "fields": {
+     "subtotal": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      38000,
+      []
+     ],
+     "cash": [
+      "accept",
+      50000,
+      []
+     ],
+     "change": [
+      "accept",
+      12000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/022.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      40000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      40000,
+      []
+     ],
+     "cash": [
+      "accept",
+      100000,
+      []
+     ],
+     "change": [
+      "accept",
+      60000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/023.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      63000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      63000,
+      []
+     ],
+     "cash": [
+      "accept",
+      70000,
+      []
+     ],
+     "change": [
+      "accept",
+      7000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/024.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      118000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      118000,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/025.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      43000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      43000,
+      []
+     ],
+     "cash": [
+      "accept",
+      50000,
+      []
+     ],
+     "change": [
+      "accept",
+      7000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/026.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      138000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      138000,
+      []
+     ],
+     "cash": [
+      "accept",
+      138000,
+      []
+     ],
+     "change": [
+      "accept",
+      0,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/027.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      56000,
+      []
+     ],
+     "tax": [
+      "accept",
+      5600,
+      []
+     ],
+     "total": [
+      "accept",
+      61600,
+      []
+     ],
+     "cash": [
+      "review",
+      61600,
+      [
+       "read in one look only"
+      ]
+     ],
+     "change": [
+      "review",
+      61600,
+      [
+       "read in one look only"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/028.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      369000,
+      []
+     ],
+     "tax": [
+      "accept",
+      38745,
+      []
+     ],
+     "total": [
+      "accept",
+      426195,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/029.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      132636,
+      []
+     ],
+     "tax": [
+      "accept",
+      13264,
+      []
+     ],
+     "total": [
+      "accept",
+      145900,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/030.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      28636,
+      []
+     ],
+     "tax": [
+      "accept",
+      2864,
+      []
+     ],
+     "total": [
+      "accept",
+      31500,
+      []
+     ],
+     "cash": [
+      "accept",
+      50000,
+      []
+     ],
+     "change": [
+      "accept",
+      18500,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/031.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      85500,
+      []
+     ],
+     "tax": [
+      "accept",
+      10260,
+      []
+     ],
+     "total": [
+      "accept",
+      113886,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/032.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      24000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      24000,
+      []
+     ],
+     "cash": [
+      "accept",
+      50000,
+      []
+     ],
+     "change": [
+      "accept",
+      26000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/033.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      117500,
+      []
+     ],
+     "tax": [
+      "review",
+      11070,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total": [
+      "accept",
+      148127,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/034.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      85000,
+      []
+     ],
+     "tax": [
+      "accept",
+      8500,
+      []
+     ],
+     "total": [
+      "accept",
+      93500,
+      []
+     ],
+     "cash": [
+      "accept",
+      100000,
+      []
+     ],
+     "change": [
+      "accept",
+      6500,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/035.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      54000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      54000,
+      []
+     ],
+     "cash": [
+      "accept",
+      104000,
+      []
+     ],
+     "change": [
+      "accept",
+      50000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/036.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      40000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      40000,
+      []
+     ],
+     "cash": [
+      "accept",
+      100000,
+      []
+     ],
+     "change": [
+      "accept",
+      60000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/037.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      20000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      20000,
+      []
+     ],
+     "cash": [
+      "accept",
+      50000,
+      []
+     ],
+     "change": [
+      "accept",
+      30000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/038.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      561800,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      664329,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/039.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      3112800,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "review",
+      3112800,
+      [
+       "read in one look only"
+      ]
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/040.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      68000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      68000,
+      []
+     ],
+     "cash": [
+      "accept",
+      100000,
+      []
+     ],
+     "change": [
+      "accept",
+      32000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/041.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      316017.0,
+      []
+     ],
+     "tax": [
+      "accept",
+      48982.68,
+      []
+     ],
+     "total": [
+      "accept",
+      365000.0,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/042.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      15000,
+      []
+     ],
+     "tax": [
+      "accept",
+      1500,
+      []
+     ],
+     "total": [
+      "accept",
+      16500,
+      []
+     ],
+     "cash": [
+      "accept",
+      50000,
+      []
+     ],
+     "change": [
+      "accept",
+      33500,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/043.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      165000.0,
+      []
+     ],
+     "tax": [
+      "accept",
+      15000.0,
+      []
+     ],
+     "total": [
+      "accept",
+      165000.0,
+      []
+     ],
+     "cash": [
+      "accept",
+      200000.0,
+      []
+     ],
+     "change": [
+      "accept",
+      35000.0,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/044.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      30000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      30000,
+      []
+     ],
+     "cash": [
+      "accept",
+      50000,
+      []
+     ],
+     "change": [
+      "accept",
+      20000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/045.png",
+    "fields": {
+     "subtotal": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      88000,
+      []
+     ],
+     "cash": [
+      "accept",
+      88000,
+      []
+     ],
+     "change": [
+      "accept",
+      0,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/046.png",
+    "fields": {
+     "subtotal": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      40000,
+      []
+     ],
+     "cash": [
+      "accept",
+      40000,
+      []
+     ],
+     "change": [
+      "accept",
+      0,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/047.png",
+    "fields": {
+     "subtotal": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      63000.0,
+      []
+     ],
+     "cash": [
+      "review",
+      63000.0,
+      [
+       "read in one look only"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/048.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      22728,
+      []
+     ],
+     "tax": [
+      "review",
+      2272,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total": [
+      "accept",
+      25000,
+      []
+     ],
+     "cash": [
+      "accept",
+      100000,
+      []
+     ],
+     "change": [
+      "accept",
+      75000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/049.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      23000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      23000,
+      []
+     ],
+     "cash": [
+      "accept",
+      50000,
+      []
+     ],
+     "change": [
+      "accept",
+      27000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/050.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      17727,
+      []
+     ],
+     "tax": [
+      "accept",
+      1773,
+      []
+     ],
+     "total": [
+      "accept",
+      19500,
+      []
+     ],
+     "cash": [
+      "accept",
+      100000,
+      []
+     ],
+     "change": [
+      "accept",
+      80500,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/051.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      303646,
+      []
+     ],
+     "tax": [
+      "accept",
+      30365,
+      []
+     ],
+     "total": [
+      "accept",
+      334011,
+      []
+     ],
+     "cash": [
+      "review",
+      334000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "change": [
+      "review",
+      11,
+      [
+       "read in one look only"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/052.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      40000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      40000,
+      []
+     ],
+     "cash": [
+      "accept",
+      100000,
+      []
+     ],
+     "change": [
+      "accept",
+      60000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/053.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      107000,
+      []
+     ],
+     "tax": [
+      "accept",
+      11235,
+      []
+     ],
+     "total": [
+      "accept",
+      123585,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/054.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      10000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      10000,
+      []
+     ],
+     "cash": [
+      "accept",
+      10000,
+      []
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/055.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      54000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "review",
+      54000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "cash": [
+      "review",
+      54000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/056.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      8181,
+      []
+     ],
+     "tax": [
+      "accept",
+      818,
+      []
+     ],
+     "total": [
+      "accept",
+      8999,
+      []
+     ],
+     "cash": [
+      "accept",
+      10000,
+      []
+     ],
+     "change": [
+      "accept",
+      1001,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/057.png",
+    "fields": {
+     "subtotal": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "review",
+      42000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "cash": [
+      "accept",
+      42000,
+      []
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/058.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      55000,
+      []
+     ],
+     "tax": [
+      "accept",
+      5500,
+      []
+     ],
+     "total": [
+      "accept",
+      60500,
+      []
+     ],
+     "cash": [
+      "accept",
+      100000,
+      []
+     ],
+     "change": [
+      "accept",
+      39500,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/059.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      616490,
+      []
+     ],
+     "tax": [
+      "accept",
+      61849,
+      []
+     ],
+     "total": [
+      "accept",
+      680500,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/060.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      26250,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      26250,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/061.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      24500,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      24500,
+      []
+     ],
+     "cash": [
+      "review",
+      24500,
+      [
+       "read in one look only"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/062.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      48000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      48000,
+      []
+     ],
+     "cash": [
+      "accept",
+      50000,
+      []
+     ],
+     "change": [
+      "accept",
+      2000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/063.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      57000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      57000,
+      []
+     ],
+     "cash": [
+      "accept",
+      60000,
+      []
+     ],
+     "change": [
+      "accept",
+      3000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/064.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      16000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "review",
+      16000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "cash": [
+      "review",
+      50000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "change": [
+      "accept",
+      34000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/065.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      13000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      13000,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/066.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      36364,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      40000,
+      []
+     ],
+     "cash": [
+      "accept",
+      50000,
+      []
+     ],
+     "change": [
+      "accept",
+      10000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/067.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      9500.0,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "review",
+      9500.0,
+      [
+       "read in one look only"
+      ]
+     ],
+     "cash": [
+      "review",
+      9500.0,
+      [
+       "read in one look only"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/068.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      20000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      20000,
+      []
+     ],
+     "cash": [
+      "accept",
+      50000,
+      []
+     ],
+     "change": [
+      "accept",
+      30000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/069.png",
+    "fields": {
+     "subtotal": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      74000,
+      []
+     ],
+     "cash": [
+      "accept",
+      100000,
+      []
+     ],
+     "change": [
+      "accept",
+      26000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/070.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      1343000,
+      []
+     ],
+     "tax": [
+      "accept",
+      142358,
+      []
+     ],
+     "total": [
+      "accept",
+      1565938,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/071.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      198000,
+      []
+     ],
+     "tax": [
+      "accept",
+      200200,
+      []
+     ],
+     "total": [
+      "accept",
+      22000,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/072.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      15909,
+      []
+     ],
+     "tax": [
+      "accept",
+      1591,
+      []
+     ],
+     "total": [
+      "accept",
+      17500,
+      []
+     ],
+     "cash": [
+      "accept",
+      20000,
+      []
+     ],
+     "change": [
+      "accept",
+      2500,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/073.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      22000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      22000,
+      []
+     ],
+     "cash": [
+      "accept",
+      25000,
+      []
+     ],
+     "change": [
+      "accept",
+      3000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/074.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      278000,
+      []
+     ],
+     "tax": [
+      "accept",
+      30024,
+      []
+     ],
+     "total": [
+      "accept",
+      330264,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/075.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      256363,
+      []
+     ],
+     "tax": [
+      "accept",
+      25637,
+      []
+     ],
+     "total": [
+      "accept",
+      282000,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/076.png",
+    "fields": {
+     "subtotal": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/077.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      17000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      17000,
+      []
+     ],
+     "cash": [
+      "accept",
+      22000,
+      []
+     ],
+     "change": [
+      "accept",
+      5000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/078.png",
+    "fields": {
+     "subtotal": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      30000,
+      []
+     ],
+     "cash": [
+      "accept",
+      30000,
+      []
+     ],
+     "change": [
+      "accept",
+      0,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/079.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      22000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "review",
+      22000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "cash": [
+      "review",
+      22000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "change": [
+      "review",
+      22000,
+      [
+       "read in one look only"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/080.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      25000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      25000,
+      []
+     ],
+     "cash": [
+      "accept",
+      25000,
+      []
+     ],
+     "change": [
+      "accept",
+      0,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/081.png",
+    "fields": {
+     "subtotal": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      50000,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/082.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      385000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      385000,
+      []
+     ],
+     "cash": [
+      "accept",
+      385000,
+      []
+     ],
+     "change": [
+      "accept",
+      0,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/083.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      20909,
+      []
+     ],
+     "tax": [
+      "accept",
+      2091,
+      []
+     ],
+     "total": [
+      "accept",
+      23000,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/084.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      36000,
+      []
+     ],
+     "tax": [
+      "accept",
+      3600,
+      []
+     ],
+     "total": [
+      "accept",
+      39600,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/085.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      179500,
+      []
+     ],
+     "tax": [
+      "accept",
+      17950,
+      []
+     ],
+     "total": [
+      "accept",
+      197450,
+      []
+     ],
+     "cash": [
+      "accept",
+      197450,
+      []
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/086.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      22000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      22000,
+      []
+     ],
+     "cash": [
+      "accept",
+      52000,
+      []
+     ],
+     "change": [
+      "accept",
+      30000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/087.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      36500,
+      []
+     ],
+     "tax": [
+      "accept",
+      3650,
+      []
+     ],
+     "total": [
+      "accept",
+      40150,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/088.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      47000,
+      []
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      47000,
+      []
+     ],
+     "cash": [
+      "accept",
+      47000,
+      []
+     ],
+     "change": [
+      "accept",
+      0,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/089.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      40000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      40000,
+      []
+     ],
+     "cash": [
+      "accept",
+      50000,
+      []
+     ],
+     "change": [
+      "accept",
+      10000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/090.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      26818,
+      []
+     ],
+     "tax": [
+      "accept",
+      2681,
+      []
+     ],
+     "total": [
+      "accept",
+      29500,
+      []
+     ],
+     "cash": [
+      "accept",
+      29500,
+      []
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/091.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      21000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      21000,
+      []
+     ],
+     "cash": [
+      "accept",
+      30000,
+      []
+     ],
+     "change": [
+      "accept",
+      9000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/092.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      240000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "review",
+      240000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "cash": [
+      "review",
+      250000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "change": [
+      "review",
+      10000,
+      [
+       "read in one look only"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/093.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      16363,
+      []
+     ],
+     "tax": [
+      "accept",
+      1636,
+      []
+     ],
+     "total": [
+      "accept",
+      17999,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/094.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      119000,
+      []
+     ],
+     "tax": [
+      "review",
+      12733,
+      [
+       "read in one look only"
+      ]
+     ],
+     "total": [
+      "accept",
+      140063,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/095.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      56181,
+      []
+     ],
+     "tax": [
+      "accept",
+      5618,
+      []
+     ],
+     "total": [
+      "review",
+      61799,
+      [
+       "read in one look only"
+      ]
+     ],
+     "cash": [
+      "accept",
+      62000,
+      []
+     ],
+     "change": [
+      "accept",
+      201,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/096.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      41000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      41000,
+      []
+     ],
+     "cash": [
+      "accept",
+      50000,
+      []
+     ],
+     "change": [
+      "accept",
+      9000,
+      []
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/097.png",
+    "fields": {
+     "subtotal": [
+      "review",
+      55000,
+      [
+       "read in one look only"
+      ]
+     ],
+     "tax": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "total": [
+      "accept",
+      55000,
+      []
+     ],
+     "cash": [
+      "accept",
+      55000,
+      []
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/098.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      215000,
+      []
+     ],
+     "tax": [
+      "accept",
+      22790,
+      []
+     ],
+     "total": [
+      "accept",
+      250690,
+      []
+     ],
+     "cash": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ],
+     "change": [
+      "abstain",
+      null,
+      [
+       "nothing readable"
+      ]
+     ]
+    }
+   },
+   {
+    "path": "data/cord/test/099.png",
+    "fields": {
+     "subtotal": [
+      "accept",
+      68180,
+      []
+     ],
+     "tax": [
+      "accept",
+      6818,
+      []
+     ],
+     "total": [
+      "accept",
+      75000,
+      []
+     ],
+     "cash": [
+      "accept",
+      75000,
+      []
+     ],
+     "change": [
+      "accept",
+      0,
+      []
+     ]
+    }
+   }
+  ]
+ }
+}
